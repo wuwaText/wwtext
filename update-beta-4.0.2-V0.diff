@@ -1,0 +1,31 @@
+diff --git a/4.0.1-beta/MultiText_zh-Hans.json b/4.0.2-beta/MultiText_zh-Hans.json
+index 9561f2e..eccc866 100644
+--- a/4.0.1-beta/MultiText_zh-Hans.json
++++ b/4.0.2-beta/MultiText_zh-Hans.json
+@@ -169820,7 +169820,7 @@
+   "LevelPlay_316700026_ChildQuestTip_undefined_8": "",
+   "LevelPlay_316700026_GeneralFloatingTipMainText_316_1": "挑战成功，可继续练习或离开",
+   "LevelPlay_316700026_LevelPlayName_316_2": "",
+-  "LevelPlay_316700026_TeachAutoShowEndMainText_316_1": "test/单人轮椅轴教学",
++  "LevelPlay_316700026_TeachAutoShowEndMainText_316_1": "test/单人循环教学",
+   "LevelPlay_316700027_ChildQuestTip_316_16": "自由练习或离开",
+   "LevelPlay_316700027_ChildQuestTip_316_17": "",
+   "LevelPlay_316700027_ChildQuestTip_316_18": "",
+@@ -169840,7 +169840,7 @@
+   "LevelPlay_316700027_ChildQuestTip_undefined_9": "",
+   "LevelPlay_316700027_GeneralFloatingTipMainText_316_1": "挑战成功，可继续练习或离开",
+   "LevelPlay_316700027_LevelPlayName_316_2": "",
+-  "LevelPlay_316700027_TeachAutoShowEndMainText_316_1": "test/单人轮椅轴教学",
++  "LevelPlay_316700027_TeachAutoShowEndMainText_316_1": "test/单人循环教学",
+   "LevelPlay_316700028_ChildQuestTip_316_16": "自由练习或离开",
+   "LevelPlay_316700028_ChildQuestTip_316_17": "",
+   "LevelPlay_316700028_ChildQuestTip_316_18": "",
+@@ -337773,7 +337773,7 @@
+   "WheelBattle_Reward_Desc10414": "单场战斗携带莉莉的队伍获得15000奇点扩张积分",
+   "WheelBattle_Reward_Desc10415": "单场战斗携带漂泊者的队伍获得5000奇点扩张积分",
+   "WheelBattle_Reward_Desc10416": "在奇点扩张中，累积击败3次达妮娅。",
+-  "WheelBattle_Reward_Desc10417": "单场战斗携带露希尔或安娜的队伍获得15000奇点扩张积分",
++  "WheelBattle_Reward_Desc10417": "单场战斗携带露希尔或安娜的队伍获得18000奇点扩张积分",
+   "WheelBattle_Reward_Desc10418": "本周期在奇点扩张中，累积击败50波次敌人",
+   "WheelBattle_Reward_Desc10419": "单场战斗携带强化共鸣者的队伍获得5000奇点扩张积分",
+   "WheelBattle_Reward_Desc10420": "在奇点扩张中，在轮次2后使用一支队伍击败5名敌人",
