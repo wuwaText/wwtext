@@ -1,0 +1,85 @@
+diff --git a/3.8.14-prod/MultiText_es.json b/3.8.16-prod/MultiText_es.json
+index fa29dea..e1d91f3 100644
+--- a/3.8.14-prod/MultiText_es.json
++++ b/3.8.16-prod/MultiText_es.json
+@@ -38214,7 +38214,7 @@
+   "EVENT_AVGmain_155_6": "Mirando los rostros aún somnolientos frente a ella, Verina niega con la cabeza, resignada. Seguir insistiendo probablemente no serviría de mucho. Se queda pensativa un momento y luego da unos toquecitos en el atril.",
+   "EVENT_AVGmain_155_7": "Ejem. Ah, cierto, casi se me olvida deciros que el <color=#d19f27>próximo mes</color> se celebrará el <color=#d19f27>centenario de nuestra escuela</color>.",
+   "EVENT_AVGmain_155_8": "El <color=#d19f27>Aniversario de la Escuela</color> será organizado conjuntamente por el <color=#d19f27>Consejo Estudiantil</color> y la <color=#d19f27>Asociación de Clubes</color>, ¡así que no solo habrá una Gala de las Artes, sino también una jornada de puertas abiertas!",
+-  "EVENT_AVGmain_155_9": "Cada clase y cada club debe preparar una actividad temática o un puesto para toda la escuela el día del festival. Así que, a partir de la semana que viene, aparte de las clases normales, todos tendrán trabajo extra.",
++  "EVENT_AVGmain_155_9": "Cada clase y cada club debe preparar una actividad temática o un puesto para toda la escuela el día del festival. Así que, a partir de la semana que viene, aparte de las clases normales, todos tendréis trabajo extra.",
+   "EVENT_AVGmain_15_1": "Aquí tiene su hotpot de ternera y tofu, director. Las salsas y las bebidas están allí. He aquí un artilugio para eliminar la espuma del hotpot. Lo desarrollé yo misma, por sugerencia de los compañeros.",
+   "EVENT_AVGmain_15_10": "También se encarga de las <color=#d19f27>relaciones externas</color> de la escuela y, en su tiempo libre, inventa artilugios... aunque sus invenciones pueden llegar a ser... demasiado creativas.",
+   "EVENT_AVGmain_15_11": "En cuanto al título de director, ¿no te lo mencionó tu familia en sus cartas? El actual director de esta escuela centenaria en la que estás a punto de matricularte es nada más y nada menos que... ¡Abby!",
+@@ -41705,11 +41705,11 @@
+   "EVENT_AVGmain_85_27": "Es cierto que se trasladó aquí este año y tiene algunos vínculos con la <color=#d19f27>Junta Escolar</color>, pero no tienes que preocuparte demasiado por ella.",
+   "EVENT_AVGmain_85_28": "Eso son cosas de mayores, nada de lo que {Male=un alumno;Female=una alumna} deba preocuparse. Ahora, vamos a lo que realmente importa. Échale un vistazo a esto.",
+   "EVENT_AVGmain_85_29": "Dicho lo cual, Abby señala una foto enmarcada que cuelga detrás de sí.",
+-  "EVENT_AVGmain_85_3": "La escuela es un hervidero de pasiones y buena onda.",
++  "EVENT_AVGmain_85_3": "La escuela es un hervidero de pasiones y buen rollo.",
+   "EVENT_AVGmain_85_30": "Las paredes del despacho del director están cubiertas de premios que la escuela ha ganado a lo largo de los años y fotos grupales de exalumnos distinguidos de cada generación. Entre ellas, hay un retrato de {Male=una;Female=un} estudiante de cabello negro y ojos dorados vagamente familiar.",
+   "EVENT_AVGmain_85_31": "No, va mucho más allá de «vagamente familiar».",
+   "EVENT_AVGmain_85_32": "Espera, ¿es mi {Male=hermana;Female=hermano} mayor? Hace tanto tiempo que no se sabe nada de {Male=ella;Female=él}...",
+-  "EVENT_AVGmain_85_33": "Eh, no esperará de verdad que me transforme en «eso» para promocionar la escuela, ¿verdad?",
++  "EVENT_AVGmain_85_33": "Eh, no esperarás de verdad que me transforme en «eso» para promocionar la escuela, ¿verdad?",
+   "EVENT_AVGmain_85_34": "¿Eh? ¿Cómo es que no sabía que tenías {Male=una hermana;Female=un hermano} mayor? Espera, ¡¿no serás una especie de ser inmortal de esos que no envejece jamás?!",
+   "EVENT_AVGmain_85_35": "Ya, claro... como si fuera posible.",
+   "EVENT_AVGmain_85_36": "¡¿Qué?!",
+@@ -41783,7 +41783,7 @@
+   "EVENT_AVGmain_90_3": "Verina se detiene a mitad de frase, mira la hora y entonces se da cuenta de que la clase ha terminado.",
+   "EVENT_AVGmain_90_4": "¿Oh? ¿Ya sonó el timbre? Entonces dejémoslo aquí por hoy. La clase ha terminado, todos a casa.",
+   "EVENT_AVGmain_90_5": "Y como último consejo de hoy: muchas cosas de este mundo pueden engañaros, pero las matemáticas no. Al menos, los números son sinceros.",
+-  "EVENT_AVGmain_90_6": "Así que nada de vaguear al llegar a casa. ¡Asegúrense de repasar matemáticas! Después de todo, mañana hay examen sorpresa.",
++  "EVENT_AVGmain_90_6": "Así que nada de vaguear al llegar a casa. ¡Aseguraos de repasar matemáticas! Después de todo, mañana hay examen sorpresa.",
+   "EVENT_AVGmain_90_7": "...",
+   "EVENT_AVGmain_90_8": "Entre quejidos y bostezos, Verina sale del aula con paso ligero y una sonrisa despreocupada.",
+   "EVENT_AVGmain_90_9": "Miras el asiento de al lado. Changli no ha aparecido en toda la tarde, pero a juzgar por la actitud de quienes te rodean, parece ser algo habitual.",
+@@ -304216,7 +304216,7 @@
+   "SolarSchoolAffairs_8_Title": "¡Ha llegado un cliente!",
+   "SolarSchoolAffairs_9_Content": "Un compañero de clase quiere una referencia para su <color=#d19f27>plan de entrenamiento físico</color>. Como es principiante, crees que debería aprender de…",
+   "SolarSchoolAffairs_9_Title": "¡Hora de entrenar!",
+-  "SolarSchoolAffairs_Opt_3_1": "Tomar exámenes y fingir que no has visto nada",
++  "SolarSchoolAffairs_Opt_3_1": "Fingir que no has visto nada",
+   "SolarSchoolAffairs_Opt_3_2": "Conmocionarse y rogarle a la profesora que te perdone",
+   "SolarSchoolAffairs_Opt_3_3": "Hablar como si nada sobre tu encarnizada batalla contra una sierpe en cierto territorio arenoso",
+   "SolarSchoolAffairs_Opt_4_1": "Confesar la verdad y pedir disculpas con Cartethyia.",
+@@ -304813,7 +304813,7 @@
+   "SolarSchoolItemName_62": "Hojuelas crujientes de lirio de bambú",
+   "SolarSchoolItemName_63": "Maceta con flores",
+   "SolarSchoolItemName_64": "Consola de sobremesa",
+-  "SolarSchoolItemName_65": "Papas fritas",
++  "SolarSchoolItemName_65": "Patatas fritas",
+   "SolarSchoolItemName_66": "Té de castaña de agua",
+   "SolarSchoolItemName_67": "Carta sobre la adquisición de la escuela",
+   "SolarSchoolItemName_68": "Álbum de graduación",
+@@ -304885,7 +304885,7 @@
+   "SolarSchoolLetter_kaoshi_1_6": "Tu nota de la gran final del Nacional:\nNota: {Score:6}\nPuesto: {Rank:6}",
+   "SolarSchoolLetter_zhuxian_3_17_1": "¡Lo siento, joven! Prometí que te llevaría a la escuela yo personalmente, pero me surgió un asunto urgente. Tengo que salir para reunirme con los miembros de la Junta Escolar. Empiezas el lunes, así que te recomiendo que te pases por la escuela antes de entonces.\nTu <color=#d19f27>paga</color> está sobre la mesa. De momento, tendrás que explorar la escuela por tu cuenta. ¡Compra lo que necesites! Nos vemos el lunes. ¡Qué ganas!\n\nP. D.: Si tienes la oportunidad, ¿me comprarías unos pasteles en la <color=#d19f27>tienda de la escuela</color> de Roccia? Está en la planta baja del edificio... extravagante. Roccia está de dependienta y sabe cuáles me gustan.",
+   "SolarSchoolLetter_zhuxian_3_17_2": "\nTu fiable tío Abby",
+-  "SolarSchoolLetter_zhuxian_3_19_1": "¡Eh! Así que ya te has levantado, ¿no?\nEl desayuno está en la mesa. Caliéntalo, ¿vale? Si no te apetece, hay más cosas en la nevera, así que agarra lo que quieras. Como es el <color=#d19f27>primer día del nuevo año escolar</color> he salido antes que tú. En dirección estamos hasta arriba de trabajo, ya sabes cómo va esto.\nEn cuanto a ti, ya he hablado con tu tutora, así que ve a completar tu inscripción. ¡No tienes por qué preocuparte! Es el primer día, ¡así que disfruta!\nAh, y no olvides buscar a la profesora Verina y recoger tu <color=#d19f27>carné de estudiante</color>.",
++  "SolarSchoolLetter_zhuxian_3_19_1": "¡Eh! Así que ya te has levantado, ¿no?\nEl desayuno está en la mesa. Caliéntalo, ¿vale? Si no te apetece, hay más cosas en la nevera, así que come lo que quieras. Como es el <color=#d19f27>primer día del nuevo año escolar</color> he salido antes que tú. Ya sabes que, como director, tengo mucho trabajo.\nEn cuanto a ti, ya he hablado con tu tutora, así que ve a hacer la matrícula. ¡No tienes por qué preocuparte! Es el primer día, ¡así que disfruta!\nAh, y no olvides ir a buscar a la profesora Verina y recoger tu <color=#d19f27>carné de estudiante</color>.",
+   "SolarSchoolLetter_zhuxian_3_19_2": "\nTu fiable tío Abby",
+   "SolarSchoolLetter_zhuxian_3_20_1": "¡Buenos días!\nEl desayuno ya está listo. Si se te pegan las sábanas, hay sándwiches en la nevera. ¡Solo es el <color=#d19f27>segundo día de escuela</color>, así que no llegues tarde!\nAh, y a partir de hoy, voy a estar hasta arriba de trabajo. Probablemente no llegue a casa hasta tarde. Así que come a tu hora, descansa y organízate.\nDespués de la escuela, tienes tiempo para descansar. ¡Ve a divertirte! Pero no te quedes fuera hasta muy tarde, o tu paga podría... verse afectada.\n\nP. D.: Durante el <color=#d19f27>almuerzo</color>, pásate por mi <color=#d19f27>oficina</color>, ¿vale? Tengo que hablar de algo contigo.",
+   "SolarSchoolLetter_zhuxian_3_20_2": "\nTu fiable tío Abby",
+diff --git a/3.8.14-prod/MultiText_es_1sthalf.json b/3.8.16-prod/MultiText_es_1sthalf.json
+index 77ed4b2..53ea947 100644
+--- a/3.8.14-prod/MultiText_es_1sthalf.json
++++ b/3.8.16-prod/MultiText_es_1sthalf.json
+@@ -1261,7 +1261,7 @@
+   "Main_YYMRDHS_41_3": "Ya has encontrado el camino a casa, Tom.",
+   "Main_YYMRDHS_41_4": "Casa... sí. Estoy en casa.",
+   "Main_YYMRDHS_41_49": "Ya lo veo... El arroyo junto a mi casa. Pequeñas pompas blancas flotando en el agua. Sé que mi esposa está ahí abajo, lavando la ropa.",
+-  "Main_YYMRDHS_41_5": "Descanse. Que tu alma no vague más.",
++  "Main_YYMRDHS_41_5": "Descansa. Que tu alma no vague más.",
+   "Main_YYMRDHS_41_50": "Continúa, Tom...",
+   "Main_YYMRDHS_41_51": "¿El ejército? Entonces, ¿se trata de un tren de uso militar? Y cuando dices ejército, te refieres a las Ciudades Federadas, ¿verdad?",
+   "Main_YYMRDHS_41_52": "Empecemos con algo sencillo. ¿Puedes recordar tu nombre?",
+@@ -1280,7 +1280,7 @@
+   "Main_YYMRDHS_44_30": "Soldado. Fíjese bien. Respire. Este tren no le lleva a la guerra. Vamos a casa.",
+   "Main_YYMRDHS_44_31": "Mire a su alrededor. Escuche con atención. Está todo tranquilo, ¿no?",
+   "Main_YYMRDHS_44_32": "¿Este tren... va a casa? Yo...",
+-  "Main_YYMRDHS_44_33": "Descanse. Que tu alma no vague más.",
++  "Main_YYMRDHS_44_33": "Descansa. Que tu alma no vague más.",
+   "Main_YYMRDHS_44_36": "{PlayerName}, supongo que tienes preguntas. Sigamos por donde lo dejamos...",
+   "Main_YYMRDHS_44_37": "Aún sigues {Male=vivo;Female=viva}. No deberías estar aquí. Este es un Tren de Almas.",
+   "Main_YYMRDHS_44_56": "(Su estado es similar al de Jedediah)...",
