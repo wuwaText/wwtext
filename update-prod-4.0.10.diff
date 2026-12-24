@@ -1,0 +1,267 @@
+diff --git a/4.0.9-prod/MultiText_es.json b/4.0.10-prod/MultiText_es.json
+index cb261c2..24f79b8 100644
+--- a/4.0.9-prod/MultiText_es.json
++++ b/4.0.10-prod/MultiText_es.json
+@@ -70750,7 +70750,7 @@
+   "FavorStory_151303_Title": "Un cuaderno, un sueño y una gatita de ojos llorosos",
+   "FavorStory_151304_Content": "Los años que Lucielle pasó estudiando en el extranjero no fueron ni de lejos tan bien como ella había imaginado. \nLa impulsiva Lucielle donó todo su dinero de viaje a los pobres de la Zona sin Ley y partió con solo unos pocos ahorros que tenía guardados. Y para colmo, había subestimado la distancia entre <te href=850091>Jinzhou</te> y la Nueva Federación, y se quedó sin fondos a mitad de camino. Durante el resto del viaje, durmió en las calles y aceptó trabajos ocasionales a cambio de sobras frías. Por suerte, la bondadosa dueña del Restaurante Panhua se apiadó de ella. No solo la acogió, sino que también le dio trabajo lavando platos en la cocina. Agradecida, Lucielle trabajó más duro que nadie. \nEn su tiempo libre, se tumbaba junto a la ventana del restaurante con un libro, hojeando frenéticamente un diccionario y sufriendo con los caracteres de <te href=850093>Huanglong</te>, que a sus ojos parecían prácticamente idénticos, todos ellos. Por suerte, Changli intervino justo a tiempo para liberarla de ese lento calvario y Lucielle comenzó a estudiar la cultura y el conocimiento de Huanglong como es debido, bajo su tutela. \nTras terminar sus estudios, Lucielle hizo las maletas y dejó Jinzhou. Siguiendo el consejo de Changli, tomó un barco hacia Septimont para perfeccionar sus habilidades de combate; pero una vez más, su ingenuidad la dejó sin un centavo. Entregó todos sus ahorros, con tanto esfuerzo ganados, a un estafador en los muelles que afirmaba tener un familiar enfermo. Para cuando se percató de la jugarreta, el estafador ya había desaparecido entre la multitud, dejando a Lucielle sin más opción que volver a viajar con lo justo. Por suerte, cuando se desmayó de hambre a un lado del camino, Lupa la llevó a su casa, salvándola de una muerte miserable en la calle. \n—¡Algún día, me convertiré en una líder de los Buscadores de Oro tan importante como papá!\n—¡No está mal! ¡Así se habla!\n—Por cierto, todavía me debes cincuenta flexiones. ¡Vamos! ¡Más te vale apresurarte o esta noche me comeré yo tu pescado a la parrilla!\n—...¡¿Q-qué?! ¡Eso no es justo!",
+   "FavorStory_151304_Title": "Las aventuras de la gatita",
+-  "FavorStory_151305_Content": "Era la primera vez que Lucielle volvía a casa desde que Satoris había fallecido. \nLevantó la cola, dudó un instante y luego llamó tres veces a la puerta. \n—¡Voy a entrar!\nLucielle empujó la puerta. La brisa del atardecer se coló en la pequeña cabaña de madera, haciendo tintinear el carillón y crujir la mecedora. \nTodo estaba tal y como recordaba. \nEl vaso de whisky a medio terminar seguía sobre la mesa, atrapando la luz del atardecer y proyectando algunos destellos arcoíris en la pared. Pilas de periódicos de CoLynch perfectamente ordenadas descansaban en el rincón, cubiertas por una fina capa de polvo. La caña de pescar a su lado, en cambio, estaba reluciente. Era evidente que alguien la había usado a escondidas mientras ella estuvo fuera... \nAl pensarlo, se rascó la cabeza con irritación. \n—De verdad, papá... \nLucielle entró en el trastero con la intención de agarrar una escoba y limpiar bien el lugar, pero en cuanto abrió la puerta, se quedó paralizada. En un pequeño estante había montones de cartas que Satoris había escrito pero nunca había enviado. Abrió una y sus dedos temblaron. La familiar escritura se desdibujaba ante sus ojos. Las cartas no contenían más que charlas cotidianas, pero cada palabra llegaba directa a su corazón, como una piedra que cae a un pozo, sembrándolo de ondas. \nDe pronto, un destello le llamó la atención desde el fondo del estante. Extendió la mano, lo tomó y lo llevó hacia la luz de la ventana. Tardó un momento en reconocer lo que sostenía: era el par de gafas de lectura que había roto papá al sentarse encima por accidente, el regalo de cumpleaños que ella le había dado cuando tenía siete años. Lucielle había supuesto que se habían perdido en algún rincón olvidado de su memoria. Jamás imaginó que papá las había guardado todo este tiempo. Sus ojos comenzaron a picarle. Se deslizó lentamente contra la pared y hundió la cabeza entre las rodillas. \n—*Miau*. \nLucielle alzó la vista. Agazapado frente a ella había un gato con un pelaje parecido al suyo. Solo entonces recordó lo que papá le había confiado en la Ruta de Ensueño. Sonrió y saludó al nuevo integrante de la familia. \n—Tú eres Michi, ¿verdad? Ven p’acá. \n—*Miau*. \nMichi obedeció y se acercó. Su cola esponjosa rozó la mejilla de Lucielle y, sin querer, le apartó una fugaz lágrima antes de que cayera. \n—¿Te gusta el pescado a la parrilla?\n—*Miau*. \n—¡Qué va, si me sale de maravilla! Cocino mucho mejor que papá... creo. \n—*Miau*. \n—Ay, vamos, lo sabrás cuando lo pruebes. Y si realmente está tan malo... ¡siempre podemos salir a comer fuera!",
++  "FavorStory_151305_Content": "Era la primera vez que Lucielle volvía a casa desde que Satoris había fallecido. \nLevantó la cola, dudó un instante y luego llamó tres veces a la puerta. \n—¡Voy a entrar!\nLucielle empujó la puerta. La brisa del atardecer se coló en la pequeña cabaña de madera, haciendo tintinear el carillón y crujir la mecedora. \nTodo estaba tal y como recordaba. \nEl vaso de whisky a medio terminar seguía sobre la mesa, atrapando la luz del atardecer y proyectando algunos destellos arcoíris en la pared. Pilas de periódicos de CoLynch perfectamente ordenadas descansaban en el rincón, cubiertas por una fina capa de polvo. La caña de pescar a su lado, en cambio, estaba reluciente. Era evidente que alguien la había usado a escondidas mientras ella estuvo fuera... \nAl pensarlo, se rascó la cabeza con irritación. \n—De verdad, papá... \nLucielle entró en el trastero con la intención de agarrar una escoba y limpiar bien el lugar, pero en cuanto abrió la puerta, se quedó paralizada. En un pequeño estante había montones de cartas que Satoris había escrito pero nunca había enviado. Abrió una y sus dedos temblaron. La familiar escritura se desdibujaba ante sus ojos. Las cartas no contenían más que charlas cotidianas, pero cada palabra llegaba directa a su corazón, como una piedra que cae a un pozo, sembrándolo de ondas. \nDe pronto, un destello le llamó la atención desde el fondo del estante. Extendió la mano, lo tomó y lo llevó hacia la luz de la ventana. Tardó un momento en reconocer lo que sostenía: era el par de gafas de lectura que había roto papá al sentarse encima por accidente, el regalo de cumpleaños que ella le había dado cuando tenía siete años. Lucielle había supuesto que se habían perdido en algún rincón olvidado de su memoria. Jamás imaginó que papá las había guardado todo este tiempo. Sus ojos comenzaron a picarle. Se deslizó lentamente contra la pared y hundió la cabeza entre las rodillas. \n—Miau. \nLucielle alzó la vista. Agazapado frente a ella había un gato con un pelaje parecido al suyo. Solo entonces recordó lo que papá le había confiado en la Ruta de Ensueño. Sonrió y saludó al nuevo integrante de la familia. \n—Tú eres Michi, ¿verdad? Ven p'acá. \n—Miau. \nMichi obedeció y se acercó. Su cola esponjosa rozó la mejilla de Lucielle y, sin querer, le apartó una fugaz lágrima antes de que cayera. \n—¿Te gusta el pescado a la parrilla?\n—Miau. \n—¡Qué va, si me sale de maravilla! Cocino mucho mejor que papá... creo. \n—Miau. \n—Ay, vamos, lo sabrás cuando lo pruebes. Y si realmente está tan malo... ¡siempre podemos salir a comer fuera!",
+   "FavorStory_151305_Title": "Sin tiempo para las lágrimas",
+   "FavorStory_160101_Content": "«¿Has oído? ¡Esa nueva Directora en la División de Defensa del <te href=850085>Ministerio de Fomento</te> no deja pasar nada por alto!» Este rumor se extendió rápidamente por <te href=850091>Jinzhou</te>, convirtiéndose pronto en el tema de conversación de la ciudad.\n\nEl <te href=850085>Ministerio de Fomento</te> ordenó un lote de materiales destinados a la construcción de una nueva línea de defensa, pero un contenedor estaba lleno de productos de calidad inferior sin etiquetar. Para complicar aún más el asunto, el lote tenía tres fabricantes diferentes, ninguno de los cuales estaba dispuesto a asumir la responsabilidad del defecto.\n\n«Directora Taoqi, tienes que ayudarnos a resolver esto. ¡El <te href=850085>Ministerio de Fomento</te> no puede simplemente acusar a personas inocentes!»\n\nLos tres representantes dijeron, sus voces se hicieron más fuertes en un intento de atraer más atención.\n\nTaoqi navegó con calma a través del alboroto, mientras suavemente se deshacía de los representantes ruidosos. «Está bien, está bien, lo entiendo», aunque en realidad no estaba prestando atención a sus quejas. Luego se agachó para inspeccionar el contenedor sin etiquetar. Después de examinar algunas piezas de materiales por un rato, Taoqi pareció tener una idea. En un tono casual, se volvió hacia los tres representantes y dijo, «Pero parece que uno de ustedes está mintiendo. O quizás, los tres lo están.»\n\nDespués de eso, Taoqi y su subordinada, Xiaoyu, visitaron discretamente tres fábricas de fabricación. Recopilaron pistas sobre la maquinaria, las rutas de transporte utilizadas esa noche, y los horarios de entrega. Con esta información, Taoqi pudo resolver el rompecabezas y asegurarse de que los que habían sido engañosos enfrentarían las consecuencias.\n\nEn cuestión de días, los rumores se extendieron por toda la ciudad. Uno de los tres representantes fue interrogado por la Directora Taoqi del <te href=850085>Ministerio de Fomento</te>. Luego, surgió la noticia de que otro representante había sido atrapado, seguido por el último. Finalmente, las Noticias de Jinzhou publicaron una historia revelando su colusión en el suministro de materiales de calidad inferior. El público se quedó atónito, mientras que solo Taoqi y Xiaoyu conocían la verdad.\n\n«¡Lo sé! ¡Es el típico dilema del prisionero! Llevaste a uno de ellos a una 'charla privada' primero, luego te aseguraste de que los otros dos supieran lo que había sucedido. Todo esto fue para presionarlos para que se traicionaran y se delataran, ¿verdad? ¿Pero cómo supiste que todos estaban mintiendo?»\n\n«Las personas pueden mentir, pero las máquinas no. Cada fábrica tiene sus propias especificaciones de máquina. La respuesta ya estaba clara cuando examiné esos materiales. Bueno... me costó varios descansos para el almuerzo.» Taoqi se quejó mientras se bajaba la máscara para dormir, decidida a recuperar esos descansos perdidos.",
+   "FavorStory_160101_Title": "Dilema del Prisionero",
+@@ -126136,7 +126136,7 @@
+   "JYDXCTYST_42_2": "En fin, diré que los Forajidos me robaron y lo anotaré como pérdidas. Perfecto. ¡Cuentas cuadradas!",
+   "JYDXCTYST_43_1": "¡Ayuda! Los Forajidos me robaron y me rompieron la pierna...",
+   "JYDXCTYST_43_2": "Por favor, ayúdeme, amable {Male=forastero;Female=forastera}. Lléveme de vuelta a Roca Búfalo. Le pagaré generosamente...",
+-  "JYDXCTYST_43_3": "¡Con esta pistola tan grande! ¡P’arriba las manos!",
++  "JYDXCTYST_43_3": "¡Con esta pistola tan grande! ¡P'arriba las manos!",
+   "JYDXCTYST_44_1": "Se ha enganchado en el fondo... ¡No, se está moviendo! ¡Vaya, este ****** es de los grandes!",
+   "JYDXCTYST_45_1": "Por Roca Búfalo, por los Buscadores de Oro, ¡por una vida sin ***** de ****!",
+   "JYDXCTYST_46_1": "¡Buenas! ¿Has encontrado «oro de verdad» hoy?",
+@@ -296314,7 +296314,7 @@
+   "SHUINIUYANST_49_2": "¡Más os vale tener cuidado, so bestias! ¡Todo lo que me debéis, lo pienso recuperar, hasta que no falte nada!",
+   "SHUINIUYANST_49_3": "Odio ser yo quien te lo diga, amigo, pero sigues plantado justo afuera de nuestra estación.",
+   "SHUINIUYANST_49_4": "¡¿Qué?! N-no puede ser... ¡¿Mi ruta de escape, tan meticulosamente calculada, estaba mal?!",
+-  "SHUINIUYANST_49_5": "Muy bien, muy bien, se te acabaron tus treinta segundos de libertad. ¿Tienes algo que decir? Vuelve p’adentro y platicamos con calma.",
++  "SHUINIUYANST_49_5": "Muy bien, muy bien, se te acabaron tus treinta segundos de libertad. ¿Tienes algo que decir? Vuelve p'adentro y platicamos con calma.",
+   "SHUINIUYANST_4_1": "Solo soy un pescador que chocó contra una ballena y la corriente me trajo hasta aquí. ¡No crucé la frontera ilegalmente! ¿Qué clase de lugar dejado de la mano del Centinela es esta Nueva Federación? ¡No tienen ninguna autoridad sobre mí!",
+   "SHUINIUYANST_4_2": "¡Yo servía a la Orden Abisal! ¡Sangré por el Primus Fenrico! El Primus puede responder por mí. ¡Tengo que volver a Raguna!",
+   "SHUINIUYANST_4_3": "Gritarme a mí no va a arreglar nada, amigo. La embajada de Raguna que expide tus papeles está en Proventus, pero necesitas papeles pa' llegar allí. Sí, ya lo sé. Es el pez que se muerde la cola.",
+@@ -299270,7 +299270,7 @@
+   "SNYGNNPCP2_13_5": "Y cuando te vayas, no olvides pisar el acelerador...",
+   "SNYGNNPCP2_13_6": "Pa' cuando esas «sanguijuelas» aparezcan, ni siquiera alcanzarán a ver el polvo que levantaste.",
+   "SNYGNNPCP2_14_1": "¡No dejes ni tu estómago ni tu aparcamiento vacíos! Tengo bebidas, aperitivos y de todo un poco. ¿Qué va a ser, cielo?",
+-  "SNYGNNPCP2_15_1": "¡Que te diviertas! ¡Asegúrate de conseguir un buen sitio p’aparcar!",
++  "SNYGNNPCP2_15_1": "¡Que te diviertas! ¡Asegúrate de conseguir un buen sitio p'aparcar!",
+   "SNYGNNPCP2_16_1": "(No tengo suficientes Monedas Caparazón. Tendré que volver más tarde).",
+   "SNYGNNPCP2_17_1": "Museo Espacial Vanguardia... ¡Duelo de vaqueros espaciales, allá vamos!",
+   "SNYGNNPCP2_1_1": "¡Buenos tapones! ¡Gracias! ¡Más, por favor! ¡Gracias!",
+@@ -315747,7 +315747,7 @@
+   "Side_XBJH_29_12": "...",
+   "Side_XBJH_29_13": "¡¿Es que no lo ves, Dorran?!",
+   "Side_XBJH_29_14": "¡Mira! ¡Mira esas montañas de allá! ¡No han cambiado ni un poquito! ¡Ni un poquito, maldita sea!",
+-  "Side_XBJH_29_15": "¿Te acuerdas de cuando Raffin, tú y yo jugábamos allí? Nos tumbábamos en la hierba y los mosquitos se nos comían vivos, ¡solo p’atrapar un par de luciérnagas!",
++  "Side_XBJH_29_15": "¿Te acuerdas de cuando Raffin, tú y yo jugábamos allí? Nos tumbábamos en la hierba y los mosquitos se nos comían vivos, ¡solo p'atrapar un par de luciérnagas!",
+   "Side_XBJH_29_16": "¡Y qué me dices del lago!",
+   "Side_XBJH_29_17": "¡Cada verano íbamos a pescar a la orilla oeste! ¡Luego nos juntábamos todos a lanzar piedras hasta que nos dolían los brazos!",
+   "Side_XBJH_29_18": "¡Ja! ¿Te acuerdas del año que nos graduamos? ¡Te tropezaste justo ahí en la orilla y del golpe te saltaste un diente!",
+@@ -315909,7 +315909,7 @@
+   "Side_XBJH_5_8": "¿No odias lo que ocurrió?",
+   "Side_XBJH_5_9": "Claro que lo odio, pero ¿pa' qué sirve el odio?",
+   "Side_XBJH_6_1": "Aún nos queda un largo camino por delante.",
+-  "Side_XBJH_6_2": "{PlayerName}, ¿{Male=listo;Female=lista} p’adentrarte en las Llanuras Polvorientas?",
++  "Side_XBJH_6_2": "{PlayerName}, ¿{Male=listo;Female=lista} p'adentrarte en las Llanuras Polvorientas?",
+   "Side_XBJH_6_3": "Vamos.",
+   "Side_XBJH_6_4": "Dame un poco más de tiempo.",
+   "Side_XBJH_6_5": "Muy bien, pongámonos en marcha.",
+diff --git a/4.0.9-prod/MultiText_es_1sthalf.json b/4.0.10-prod/MultiText_es_1sthalf.json
+index 2d20018..2e8f860 100644
+--- a/4.0.9-prod/MultiText_es_1sthalf.json
++++ b/4.0.10-prod/MultiText_es_1sthalf.json
+@@ -572,7 +572,7 @@
+   "Main_XLB_1_1_135_8": "Nunca pensé que serías tú...",
+   "Main_XLB_1_1_135_9": "Así es. Me buscáis a mí. Yo maté a Larabel.",
+   "Main_XLB_1_1_136_1": "¡Papá! ¿Dónde está papá?",
+-  "Main_XLB_1_1_136_10": "¡Perdona por haberte quitado tanto tiempo! En cuanto termine, ¡te invito a un Ponche Achicharrado Mu-Mu! ¡Ah, y otro p’Abby!",
++  "Main_XLB_1_1_136_10": "¡Perdona por haberte quitado tanto tiempo! En cuanto termine, ¡te invito a un Ponche Achicharrado Mu-Mu! ¡Ah, y otro p'Abby!",
+   "Main_XLB_1_1_136_11": "Así que suéltame, ¿vale? Tengo que...",
+   "Main_XLB_1_1_136_12": "Lucielle.",
+   "Main_XLB_1_1_136_13": "Contacté con Anna. Está organizando una escolta para la gente del pueblo.",
+@@ -681,7 +681,7 @@
+   "Main_XLB_1_1_144_13": "Puf. Llevo años arreglando el Crisol por la mañana y sirviendo pollo frito por la noche. Los días se mezclan unos con otros. No me di cuenta de lo rápido que pasó el tiempo.",
+   "Main_XLB_1_1_144_14": "¿Cómo está Falkor? ¿Por qué no ha venido contigo?",
+   "Main_XLB_1_1_144_15": "Ese tontainas hoy no libra. Esa gente de Ashridge es una auténtica escoria. Ni siquiera le dan un día libre al chico.",
+-  "Main_XLB_1_1_144_16": "Ya le digo que deje ese trabajo si es demasiado, pero solo dice que tiene que hacer su parte p’ayudar a su hermana. Dice que va a aguantar, pase lo que pase.",
++  "Main_XLB_1_1_144_16": "Ya le digo que deje ese trabajo si es demasiado, pero solo dice que tiene que hacer su parte p'ayudar a su hermana. Dice que va a aguantar, pase lo que pase.",
+   "Main_XLB_1_1_144_17": "El pequeño revoltoso ha crecido...",
+   "Main_XLB_1_1_144_18": "Así que ya ves, viejo, puede que andemos un poco cortos de dinero, pero Falkor y yo estamos bien en Proventus. Ya no tienes que preocuparte por nosotros.",
+   "Main_XLB_1_1_144_19": "Le prometí a tu padre que cuidaría de vosotros. Esa promesa sigue vigente hasta que ambos estéis bien establecidos.",
+@@ -834,7 +834,7 @@
+   "Main_XLB_1_1_159_3": "Te lo voy a impedir.",
+   "Main_XLB_1_1_159_4": "Qué pena. De verdad pensé que lo entenderías...",
+   "Main_XLB_1_1_159_5": "Pero supongo que no importa. Mi plan ya está en marcha. Pronto me agradecerás que te haya salvado.",
+-  "Main_XLB_1_1_159_6": "Si tu plan es despertar a Pólemos y usarlo p’acabar con Energías Ashridge... me temo que Anna ya lo ha contenido.",
++  "Main_XLB_1_1_159_6": "Si tu plan es despertar a Pólemos y usarlo p'acabar con Energías Ashridge... me temo que Anna ya lo ha contenido.",
+   "Main_XLB_1_1_159_7": "Todavía no es tarde pa' dar marcha atrás... *cof*... Anda, acompáñame a casa.",
+   "Main_XLB_1_1_159_8": "¡JA, JA, JA, JA, JA!",
+   "Main_XLB_1_1_159_9": "¿Crees en el destino, viejales?",
+@@ -1143,7 +1143,7 @@
+   "Main_XLB_1_1_197_25": "Pensándolo bien, mira que llamarlo «Michi»... Papá no era muy original, ¿eh?",
+   "Main_XLB_1_1_197_26": "¿Qué tal estás? ¿Ya te has recuperado de tus heridas?",
+   "Main_XLB_1_1_197_27": "¡Estoy bien! ¡Ya ves! ¡Vivita y coleando!",
+-  "Main_XLB_1_1_197_28": "He trabajado duro cada día p’acercarme a mi sueño, paso a paso.",
++  "Main_XLB_1_1_197_28": "He trabajado duro cada día p'acercarme a mi sueño, paso a paso.",
+   "Main_XLB_1_1_197_29": "Je. Algún día, seré el tipo de líder al que la gente mira sabiendo que está en buenas manos.",
+   "Main_XLB_1_1_197_3": "Jefa Lucielle.",
+   "Main_XLB_1_1_197_30": "Ah, por cierto. Anna comentó que necesitaba verte. Yo también voy hacia Viejo Edén. ¿Vamos {Male=juntos;Female=juntas}?",
+@@ -2265,7 +2265,7 @@
+   "ZYJDLQ_17_16": "Los Buscadores de Oro también se pelean entre ellos y tengo que ayudarlos a resolver las cosas sin que se rompan sus amistades.",
+   "ZYJDLQ_17_17": "¡Y los oficiales de patrulla me piden favores sin cesar!",
+   "ZYJDLQ_17_18": "Pero supongo que así es como una se convierte en líder. Todo a su tiempo, ¿no?",
+-  "ZYJDLQ_17_19": "Es un montón de trabajo y a veces termino p’al arrastre... Pero luego pienso en cómo papá me confió el futuro de los Buscadores de Oro y me vuelven las energías.",
++  "ZYJDLQ_17_19": "Es un montón de trabajo y a veces termino p'al arrastre... Pero luego pienso en cómo papá me confió el futuro de los Buscadores de Oro y me vuelven las energías.",
+   "ZYJDLQ_17_2": "¡Y tú también has ayudado muchísimo! ¡Buen trabajo!",
+   "ZYJDLQ_17_20": "¡Así que me estoy esforzando mucho pa' estar a la altura!",
+   "ZYJDLQ_17_21": "Eso es realmente impresionante, Lucielle.",
+@@ -2301,7 +2301,7 @@
+   "ZYJDLQ_19_26": "Gracias por el aviso. Iremos con cuidado.",
+   "ZYJDLQ_19_27": "¿Puedo contar contigo para que vigiles si hay peligro mientras estoy bajo el agua, ayudante Lucielle?",
+   "ZYJDLQ_19_28": "¡Claro que sí!",
+-  "ZYJDLQ_19_29": "Una cosa más, pequeña Lucielle. La próxima vez que vengas p’acá, trae a más Buscadores de Oro contigo.",
++  "ZYJDLQ_19_29": "Una cosa más, pequeña Lucielle. La próxima vez que vengas p'acá, trae a más Buscadores de Oro contigo.",
+   "ZYJDLQ_19_3": "¿Bop?",
+   "ZYJDLQ_19_30": "Sé que intentas cuidarnos como lo hacía Satoris, pero no te pienses que tienes que hacerlo todo sola.",
+   "ZYJDLQ_19_31": "«Confía en tus amigos pa' que vigilen tu espalda». Ese es el código de los Buscadores de Oro, ¿recuerdas?",
+@@ -2407,7 +2407,7 @@
+   "ZYJDLQ_40_9": "De ahí es de donde proceden todos los Brotes. Ya he visto a varios regresar con Mamá Kubella.",
+   "ZYJDLQ_42_1": "Goterón llegó a casa. Me alegro.",
+   "ZYJDLQ_42_2": "La lluvia es tan agradable y fresca... Quedarme un rato a la fresca me hace sentir mejor.",
+-  "ZYJDLQ_42_3": "¡Creo que me quedaré un rato más p’asegurarme de que nada raro pase durante la Temporada de Tormentas antes de volver!",
++  "ZYJDLQ_42_3": "¡Creo que me quedaré un rato más p'asegurarme de que nada raro pase durante la Temporada de Tormentas antes de volver!",
+   "ZYJDLQ_42_4": "Me quedaré aquí contigo.",
+   "ZYJDLQ_42_5": "Yo echaré un vistazo para ver cómo va la Temporada de Tormentas.",
+   "ZYJDLQ_43_1": "{PlayerName}, ¿recuerdas el lugar donde nos encontramos con Goterón por primera vez?",
+@@ -2449,7 +2449,7 @@
+   "ZYJDLQ_5_17": "Normalmente, aquí las cosas ya suelen estar mal. La gente piensa en este sitio como en una línea de defensa, así que nadie le presta mucha atención.",
+   "ZYJDLQ_5_18": "Pero últimamente la temporada seca se ha estado alargando más y más... Mmm. Seguro que esas viejas instalaciones que dejó Energías Ashridge están dando problemas otra vez.",
+   "ZYJDLQ_5_19": "Por otro lado, la gente de la caravana dijo haber visto un Excavador sospechoso rondando por aquí.",
+-  "ZYJDLQ_5_2": "¡Gracias! Temía que Moby Jr. lo hiciera pedazos si lo llamaba p’ayudar.",
++  "ZYJDLQ_5_2": "¡Gracias! Temía que Moby Jr. lo hiciera pedazos si lo llamaba p'ayudar.",
+   "ZYJDLQ_5_20": "Así que pensé que los Brotes que andan cerca de los Espejismos podrían saber algo. Vale la pena intentarlo, ¿no?",
+   "ZYJDLQ_5_21": "Me costó un poco, pero por fin encontré al Excavador sospechoso en cuestión.",
+   "ZYJDLQ_5_22": "¡Estaba a punto de intentar comunicarme con él cuando casi se lanzó a un géiser en erupción!",
+@@ -2476,7 +2476,7 @@
+   "ZYJDLQ_5_41": "Pero... el agua... Uuuf...",
+   "ZYJDLQ_5_42": "Por supuesto, Lucielle.",
+   "ZYJDLQ_5_43": "¡Yujuuu!",
+-  "ZYJDLQ_5_44": "¡Venga, vamos p’allá!",
++  "ZYJDLQ_5_44": "¡Venga, vamos p'allá!",
+   "ZYJDLQ_5_45": "(Ahora que lo pienso, a Lucielle tampoco le hacía mucha gracia ir bajo el agua... A los gatos no les hace gracia el agua).",
+   "ZYJDLQ_5_46": "Yo me encargo de la parte submarina.",
+   "ZYJDLQ_5_47": "¿Eh? ¿Seguro, {PlayerName}?",
+diff --git a/4.0.9-prod/MultiText_fr.json b/4.0.10-prod/MultiText_fr.json
+index e2e7e1e..0e70039 100644
+--- a/4.0.9-prod/MultiText_fr.json
++++ b/4.0.10-prod/MultiText_fr.json
+@@ -296138,7 +296138,7 @@
+   "SHUINIUYANSTZB_8235_4": "Tu étais sur le champ de bataille… J'ai vu tes… yeux dorés, {Male=petit;Female=petite}…",
+   "SHUINIUYANSTZB_8235_5": "Désolée. Mon père a combattu pendant la guerre des Résonateurs. Il vieillit, il n'a plus toujours les idées claires… Il a peut-être cru reconnaître {Male=un ancien camarade;Female=une ancienne camarade}…",
+   "SHUINIUYANSTZB_8235_6": "Non, non… Vous ne comprenez pas ! Les germes de la guerre sont toujours là. Personne ne les a oubliés…",
+-  "SHUINIUYANSTZB_8236_1": "La meilleure recette, c'est un hot-dog aux beurrefruits et aux oignons et cornichons !",
++  "SHUINIUYANSTZB_8236_1": "La meilleure recette, c'est un hot-dog aux fruits-beurres et aux oignons et cornichons !",
+   "SHUINIUYANSTZB_8236_2": "Quand je pense qu'à l'époque, à Proventus, j'ai eu l'idée de mettre un produit aussi délicieux dans une salade…",
+   "SHUINIUYANSTZB_8236_3": "Je me suis fait avoir par la campagne de CoLynch de « mode de vie sain »… Miam, miam…",
+   "SHUINIUYANSTZB_8236_4": "Ça disait… miam, miam… que la salade de Fruit-beurre cale bien, regorge de nutriments et aide à garder la ligne…",
+@@ -296400,7 +296400,7 @@
+   "SHUINIUYANST_72_3": "Des hot-dogs grillés à la flamme avec des cornichons, c'est le Graal ! Il ne faut pas croire que les chefs mettent cent épices dedans. Un ventre bien rempli, il n'y a pas de mal à ça !",
+   "SHUINIUYANST_73_1": "J'ai entendu des coups de feu hier soir… La guerre a repris ou quoi ?!",
+   "SHUINIUYANST_73_2": "Non, papa. C'est juste les extracteurs miniers d'Ashridge qui récupèrent des Tacéites. La guerre est terminée.",
+-  "SHUINIUYANST_74_1": "La meilleure recette, c'est un hot-dog aux beurrefruits et aux oignons et cornichons !",
++  "SHUINIUYANST_74_1": "La meilleure recette, c'est un hot-dog aux fruits-beurres et aux oignons et cornichons !",
+   "SHUINIUYANST_74_2": "Quand je pense qu'à l'époque, à Proventus, j'ai eu l'idée de mettre un produit aussi délicieux dans une salade…",
+   "SHUINIUYANST_74_3": "Je me suis fait avoir par la campagne de CoLynch de « mode de vie sain »… Miam, miam…",
+   "SHUINIUYANST_75_1": "Chérie, quand je te frappe, vole un peu plus haut. Avec un angle complexe !",
+@@ -301630,7 +301630,7 @@
+   "ST_SNYGNNPC_19_1": "Je n'ai pas assez de crédits coquilles… Je reviendrai plus tard.",
+   "ST_SNYGNNPC_1_1": "Bonjour. Un hot-dog aux cornichons, tout juste préparé, ça te dit ?",
+   "ST_SNYGNNPC_20_1": "Bienvenue dans le saloon Buffalo. Je vous sers quelque chose ?",
+-  "ST_SNYGNNPC_21_1": "Beurrefruits, ginsengs Veille-nuit, Langueflore… Ce sont pourtant les mêmes ingrédients que ceux qu'Ambrose utilise. Alors, pourquoi quand c'est moi qui le fais, ça ne donne pas le même résultat ?",
++  "ST_SNYGNNPC_21_1": "Fruit-beurre, ginsengs Veille-nuit, Langueflore… Ce sont pourtant les mêmes ingrédients que ceux qu'Ambrose utilise. Alors, pourquoi quand c'est moi qui le fais, ça ne donne pas le même résultat ?",
+   "ST_SNYGNNPC_21_10": "Hé hé, je plaisante. Je ne vais pas vous faire goûter mes essais. Mais quand j'aurai trouvé, le premier verre sera pour vous. Et là, vous ne pourrez pas refuser.",
+   "ST_SNYGNNPC_21_2": "Chacun son domaine d'expertise.",
+   "ST_SNYGNNPC_21_3": "C'est peut-être votre technique ?",
+@@ -354451,7 +354451,7 @@
+   "XCSTDH_4_3": "Oh ? Tu en veux un aussi ?",
+   "XCSTDH_4_4": "Est-ce autorisé ?",
+   "XCSTDH_4_5": "Merci, mais je vais passer mon tour...",
+-  "XCSTDH_4_6": "Bien sûr ! Tu aimes les Pépites de chocolat ? Alors tu es {Male=mon frère;Female=ma sœur}, liens du sang ou pas ! Tiens, goûte ! Lemongrass Beurrefruit, mon parfum préféré. Si tu le rates, tu ne le reverras plus !",
++  "XCSTDH_4_6": "Bien sûr ! Tu aimes les Pépites de chocolat ? Alors tu es {Male=mon frère;Female=ma sœur}, liens du sang ou pas ! Tiens, goûte ! Citronelle, Fruit-beurre, mon parfum préféré. Si tu le rates, tu ne le reverras plus !",
+   "XCSTDH_4_7": "Ah, les pépites de chocolat ne te tentent pas ? Du jamais-vu ! Tu as le cafard ? Hum… Raison de plus pour manger du sucré ! Allez, sers-toi !",
+   "XCSTDH_4_8": "Tiens, prends-en un. Goûte. Mais ne le mange pas comme moi, hum. Je donne le mauvais exemple, alors ne m'imite surtout pas !",
+   "XCSTDH_4_9": "Faire tomber une pépite de chocolat, c'est pas bien grave. Mais si elle se coince dans ta gorge… là, c'est une autre histoire…",
+@@ -357889,7 +357889,7 @@
+   "YPSHGST_3_8": "Ha ha ha ! C'est tout ? Three Faces est vraiment à sec !",
+   "YPSHGST_3_9": "Bon, je vais te laisser partir. Mais jure-moi de ne parler de cet endroit à personne.",
+   "YPSHGST_4_1": "Avec un supplément, je te livre direct du Port Argo.",
+-  "YPSHGST_4_2": "Du Beurrefruit pour hot-dogs, ça craint rien, hein ?",
++  "YPSHGST_4_2": "Du Fruit-beurre pour hot-dogs, ça craint rien, hein ?",
+   "YPSHGST_4_3": "Le gars d'Ashridge est là. Paie-le en main propre !",
+   "YPSHGST_4_4": "J'ai d'autres clients. Paie, ou tes caisses restent ici !",
+   "YPSHGST_5_1": "Chef, livrez ça au port d'Argo ? On peut s'arranger.",
+diff --git a/4.0.9-prod/MultiText_ja_1sthalf.json b/4.0.10-prod/MultiText_ja_1sthalf.json
+index 6090b8d..55ea044 100644
+--- a/4.0.9-prod/MultiText_ja_1sthalf.json
++++ b/4.0.10-prod/MultiText_ja_1sthalf.json
+@@ -205,7 +205,7 @@
+   "Main_XLB_1_1_10_46": "ミサイル発射シークエンス起動。カウントダウン、10、9……",
+   "Main_XLB_1_1_10_47": "寝たフリで誤魔化す気か……おい、立てよ！",
+   "Main_XLB_1_1_10_48": "あなたの乗る潜水艦めがけて、突如ミサイルが迫った。反応する間もなく、ゴールドランナーを名乗る傭兵の一団がその隙を突き、乗客を人質に取って潜水艦をジャックする。共鳴者モニタリング装置を着けているため共鳴エナジーを使えず、あなたは身を潜めて好機を待つしかなかった。傭兵たちは爆弾で乗客を脅して従わせ、寡占企業によるゴールドランナーへの迫害を1人ずつ糾弾するよう命じる。そこへ、同じくゴールドランナーを名乗る猫耳の少女が自ら歩み出て話しかけ、傭兵の注意を引きつつ、あなたと連携して危機を打開しようと試みた。だが少女の嘘がばれかけた瞬間、あなたは背後から傭兵の1人を気絶させ、事態を収める。ようやく一息つけると思ったのも束の間、ミサイル発射の警報が突然鳴り響く……",
+-  "Main_XLB_1_1_10_5": "全員動くな。",
++  "Main_XLB_1_1_10_5": "全員動くな！",
+   "Main_XLB_1_1_10_6": "兄貴、艦長を押さえました！潜水艦は予定通り浮上してます！",
+   "Main_XLB_1_1_10_7": "この船は俺たち<te href=750074>ゴールドランナー</te>が預かる。命が惜しけりゃ大人しくしろ。逆らえば、まとめて吹っ飛ばすぞ！",
+   "Main_XLB_1_1_10_8": "（アブ）",
+diff --git a/4.0.9-prod/MultiText_pt.json b/4.0.10-prod/MultiText_pt.json
+index f505026..93b801c 100644
+--- a/4.0.9-prod/MultiText_pt.json
++++ b/4.0.10-prod/MultiText_pt.json
+@@ -44408,11 +44408,11 @@
+   "EVENT_FKDJMYBYDH_47_15": "Por falar nisso...",
+   "EVENT_FKDJMYBYDH_47_16": "...Que tal uma rodada?",
+   "EVENT_FKDJMYBYDH_47_17": "Ah, sem problemas, eu já estava mesmo pensando em descansar um pouco por aqui... Venha, deixe-me testemunhar a força do Herói dos Heróis.",
+-  "EVENT_FKDJMYBYDH_47_2": "A figura lendária, Herói dos Heróis, que lutou ao lado da Éfora Augusta e salvou Rinascita das garras do Trenodiano?",
++  "EVENT_FKDJMYBYDH_47_2": "A figura lendária, {Male=Herói dos Heróis;Female=Heroína dos Heróis}, que lutou ao lado da Éfora Augusta e salvou Rinascita das garras do Trenodiano?",
+   "EVENT_FKDJMYBYDH_47_3": "Ela está certa.",
+   "EVENT_FKDJMYBYDH_47_4": "Agradeço por me poupar de uma autoapresentação.",
+   "EVENT_FKDJMYBYDH_47_5": "Perdoe-me. Estou longe de Septimont faz algum tempo e só ouvi relatos esparsos trazidos pelo pessoal da minha terra.",
+-  "EVENT_FKDJMYBYDH_47_6": "Uma figura heroica de olhos dourados e os companheiros que lutavam com {TA} derrotaram o Leviatã e libertaram Rinascita de seu destino... Por favor, permita-me dirigir a você meus agradecimentos e louvores, {PlayerName}.",
++  "EVENT_FKDJMYBYDH_47_6": "Uma figura heroica de olhos dourados e seus companheiros que lutavam junto derrotaram a Leviatã e libertaram Rinascita de seu destino... Por favor, permita-me dirigir a você meus agradecimentos e louvores, {PlayerName}.",
+   "EVENT_FKDJMYBYDH_47_7": "Você é um Gladiador? O que te traz à Nova Federação?",
+   "EVENT_FKDJMYBYDH_47_8": "As Dissonâncias Transgressoras daqui, é claro. Ouvi de um espectador do Agon que veio de longe que a Nova Federação tem todo tipo de Dissonância Transgressora única, e algumas delas até foram modificadas artificialmente.",
+   "EVENT_FKDJMYBYDH_47_9": "Como tenho certeza de que sabe, nós, Septimontanos, buscamos força. Precisamos de Ecos cada vez mais fortes, como parceiros ou como rivais para aprimorar nossas habilidades.",
+@@ -299220,7 +299220,7 @@
+   "SNYAJXH_1_13": "Um brinde a todas as belas paisagens que já vimos. Com esta \"Noite de Fogos\", saúdo você e Rinascita.",
+   "SNYAJXH_1_14": "Saúdo você também.",
+   "SNYAJXH_1_15": "Haha, juro pela honra de Rabelle — ops, quer dizer, dos caça-ouros! Garanto que é totalmente inofensivo.",
+-  "SNYAJXH_1_16": "Um brinde às aventuras imprevisíveis e aos dias livres e maravilhosos. Com este \"Laureado\", saúdo você e Rinascita.",
++  "SNYAJXH_1_16": "Um brinde às aventuras imprevisíveis e aos dias livres e maravilhosos. {Male=Laureado;Female=Laureada}, saúdo você e Rinascita.",
+   "SNYAJXH_1_17": "Beber.",
+   "SNYAJXH_1_18": "Você fala de uma longa noite sem retorno, da vigília sob milhares de luzes e de um amanhã que nunca deixa de renascer...",
+   "SNYAJXH_1_19": "Hum... amargor, calor... e quanto ao amanhã que nunca deixa de renascer, é claro que precisa deixar o mais importante: um retrogosto adocicado.",
+diff --git a/4.0.9-prod/MultiText_zh-Hans.json b/4.0.10-prod/MultiText_zh-Hans.json
+index 9febf91..a315056 100644
+--- a/4.0.9-prod/MultiText_zh-Hans.json
++++ b/4.0.10-prod/MultiText_zh-Hans.json
+@@ -45588,7 +45588,7 @@
+   "Entity_02aebf4c36588631787dee04bd37afe352ca0b6379843129c0a892717386419b": "索兰",
+   "Entity_02b26aba91386b611cc5dd303af40ac3464e6ab6ee4eae64ade3deabdd9805c7": "使用开关",
+   "Entity_02b45124c146534e68c0ff1bb4a571058b6bfdf1ae9639d9a5fc752d52095532": "阿进",
+-  "Entity_02ca0d1127b5735653ca59109808c4c945f06352bd428194f3a50c124b1e08e1": "test/聊聊",
++  "Entity_02ca0d1127b5735653ca59109808c4c945f06352bd428194f3a50c124b1e08e1": "聊聊",
+   "Entity_02dbb278608b96f581f2bbcddd02c27d4883bb5af642c2e4239f8778fc202325": "晋陆",
+   "Entity_02dcfa0bece58922cad2a5922ee9055eb5055cb00a1c92cb54199d91c8e8e71e": "仁司",
+   "Entity_02e0d854bb7f17993c9f4ba2a070992f47e621a93c5daa767f61f339e5eef533": "莱玛",
+@@ -229911,7 +229911,7 @@
+   "MusicDes_30000038_Text": "与叹息古龙对决时的背景音乐其二",
+   "MusicDes_310000001_Text": "于4.0版本登陆索拉里斯时的背景音乐。",
+   "MusicDes_310000002_Text": "沙多里斯离世时的背景音乐。",
+-  "MusicDes_310000003_Text": "露希尔和阿比卢道别时的背景音乐。",
++  "MusicDes_310000003_Text": "露希尔和拉比卢道别时的背景音乐。",
+   "MusicDes_310000004_Text": "「普罗米厄的怀抱下」动画短片的背景音乐。",
+   "MusicDes_310000005_Text": "下城场景的背景音乐。",
+   "MusicDes_310000006_Text": "进入梦路时的背景音乐。",
+diff --git a/4.0.9-prod/MultiText_zh-Hant.json b/4.0.10-prod/MultiText_zh-Hant.json
+index 680b132..18d6e91 100644
+--- a/4.0.9-prod/MultiText_zh-Hant.json
++++ b/4.0.10-prod/MultiText_zh-Hant.json
+@@ -229911,7 +229911,7 @@
+   "MusicDes_30000038_Text": "與嘆息古龍對決時的背景音樂其二",
+   "MusicDes_310000001_Text": "於4.0版本登陸索拉里斯時的背景音樂。",
+   "MusicDes_310000002_Text": "沙多里斯離世時的背景音樂。",
+-  "MusicDes_310000003_Text": "露希爾和阿比盧道別時的背景音樂。",
++  "MusicDes_310000003_Text": "露希爾和拉比盧道別時的背景音樂。",
+   "MusicDes_310000004_Text": "「普羅米厄的懷抱下」動畫短片的背景音樂。",
+   "MusicDes_310000005_Text": "下城場景的背景音樂。",
+   "MusicDes_310000006_Text": "進入夢路時的背景音樂。",
