@@ -1,0 +1,385 @@
+diff --git a/4.0.10-prod/MultiText_de.json b/4.0.11-prod/MultiText_de.json
+index a03e224..3f809c9 100644
+--- a/4.0.10-prod/MultiText_de.json
++++ b/4.0.11-prod/MultiText_de.json
+@@ -57434,6 +57434,7 @@
+   "ErrorCode_FloroRanchTributeCoinLimit_Text": "Nicht genügend Traumland-Gutscheine",
+   "ErrorCode_FunctionUnlocked": "Funktion nicht freigeschaltet",
+   "ErrorCode_GachaRoleDevelopInsNotOpen": "Instanz geschlossen oder du befindest dich im Koop-Modus",
++  "ErrorCode_GivebackScoreCannotReward_Text": "",
+   "ErrorCode_H5ViewActivityNotFindDb": "Spielerinformationen konnten nicht abgerufen werden. Bitte versuche es später erneut.",
+   "ErrorCode_HarvestActivityLimitDataNotFind_Text": "Die Parameter des Events sind nicht korrekt, wenn du Fragen hast, wende dich bitte an den Kundenservice, um sie zu klären.",
+   "ErrorCode_HarvestDiffConfigNotFind_Text": "Die Parameter des Events sind nicht korrekt, wenn du Fragen hast, wende dich bitte an den Kundenservice, um sie zu klären.",
+@@ -108358,7 +108359,7 @@
+   "HelpText_7_Title": "Charaktervorstellung: Taoqi",
+   "HelpText_80_Content": "Teilnahmevoraussetzung\nErreiche Allianzstufe 8\n\nEventregeln\nLogge dich während des Events täglich ein, um Anmeldebelohnungen abzuholen. Jeden Tag ab 04:00 Uhr (Serverzeit) ist eine neue Belohnung verfügbar.\nNach Eventende werden alle nicht abgeholten Anmeldebelohnungen innerhalb von 30 Tagen beim Einloggen per Ingame-Post zugestellt.",
+   "HelpText_80_Title": "Eventregeln über Geschenke des Himmelslichts",
+-  "HelpText_844_Content": "[Charakterprüfung]\nErlerne die Kampftechniken des jeweiligen Resonators in der Simulationsherausforderung.\n※Bei Netzwerkproblemen oder einer zu hohen Auslastung des Geräts kann die Auto-Demo bestimmter Teamaufstellungs-Tutorials fehlerhaft dargestellt werden. Bitte überprüfe deine Netzwerkverbindung oder passe die Einstellungen an, bevor du es erneut versuchst.\n\n[Grundtraining]\nErlerne grundlegende Kampftechniken in der Simulationsherausforderung.",
++  "HelpText_844_Content": "[Charakterprüfung]\nErlerne die Kampftechniken des jeweiligen Resonators in der Simulationsherausforderung.\n※ Bei Netzwerkproblemen oder einer zu hohen Auslastung des Geräts kann die Auto-Demo bestimmter Teamaufstellungs-Tutorials fehlerhaft dargestellt werden. Bitte überprüfe deine Netzwerkverbindung oder passe die Einstellungen an, bevor du es erneut versuchst.\n※ Die Auto-Demo zeigt nur ein Beispiel. Im Kampf kann die Wirkung abweichen.\n\n[Grundtraining]\nErlerne grundlegende Kampftechniken in der Simulationsherausforderung.",
+   "HelpText_844_Title": "Wachstumspfad",
+   "HelpText_84_Content": "[Eventbeschreibung]\nUm den Rovern aus der ganzen Welt für ihre freundliche Unterstützung zu danken, verschenken wir während des Events verschiedene Belohnungen.\nDu kannst deine Belohnungen abholen, sobald das Event verfügbar ist.\n\n[Teilnahmevoraussetzung]\nErreiche Allianzstufe 8 oder höher.\n\n[Eventregeln]\nDie Belohnungen für dieses Event werden in drei Phasen unterteilt, wobei jede Phase zu einem festgelegten Zeitpunkt freigeschaltet wird (Serverzeit im Spiel 04:00).\nNach dem Ende des Events werden die Belohnungen nicht erneut per Post im Spiel verschickt. Achte daher auf die Eventzeit und hole die Belohnungen vor dem Ende des Events ab.",
+   "HelpText_84_Title": "Besonderer Dank",
+@@ -109802,7 +109803,7 @@
+   "HuanglongXZ_4_31": "Du wachst neben Chixia und Yangyang auf und merkst, dass all deine Erinnerungen verschwunden sind. Du bist ein Rover, der in dieses fremde Land geworfen wurde und dies ist der Name, den man dir gegeben hat. Als du dich gerade zurechtmachen willst, lädt dich Yangyang ein, mitzukommen, doch sofort umfängt euch die düstere Präsenz eines Tacet-Felds.",
+   "HuanglongXZ_4_5": "Du kannst mich Chixia nennen ... Und, sie ist Yangyang!",
+   "HuanglongXZ_4_6": "Wir sind in den Geisterschluchten. Das ist am Rand von Jinzhou, Huanglong.",
+-  "HuanglongXZ_4_7": "Deine Kleidung sieht nicht lokal aus. Bist du ein herumreisender Abenteurer von weit her oder ... jemand, der nach Hause zurückkehrt?",
++  "HuanglongXZ_4_7": "Deine Kleidung sieht nicht lokal aus. Bist du {Male=ein Reisender;Female=eine Reisende} von weit her oder ... jemand, der nach Hause zurückkehrt?",
+   "HuanglongXZ_4_8": "... Rover?",
+   "HuanglongXZ_4_9": "Ich erinnere mich nicht.",
+   "HuanglongXZ_5_1": "Rover, ich weiß, dass du dich an nichts erinnern kannst, aber es gibt eine Sache, bei der ich mir zu 90 % ... nein, zu 100 % sicher bin! Du musst auch {Male=ein Resonator;Female=eine Resonatorin} sein.",
+@@ -275026,7 +275027,7 @@
+   "Quest_273750000_ChildQuestTip_273_16": "Finde das Notenblatt im Falkenhorst.",
+   "Quest_273750000_ChildQuestTip_273_17": "Finde das Notenblatt am Nullpunkt.",
+   "Quest_273750000_ChildQuestTip_273_18": "Das Notenblatt im Autokino Sonnenlicht.",
+-  "Quest_273750000_ChildQuestTip_273_19": "Finde das Notenblatt in den Salzkorallenquellen.",
++  "Quest_273750000_ChildQuestTip_273_19": "Notenblatt im Bogenquellen-Wasserweg.",
+   "Quest_273750000_ChildQuestTip_273_20": "Finde das Notenblatt in der Traumfänger-Siedlung.",
+   "Quest_273750000_ChildQuestTip_273_23": "",
+   "Quest_273750000_ChildQuestTip_273_3": "Suche nach Lucielle.",
+diff --git a/4.0.10-prod/MultiText_en.json b/4.0.11-prod/MultiText_en.json
+index a7ef13f..6537b40 100644
+--- a/4.0.10-prod/MultiText_en.json
++++ b/4.0.11-prod/MultiText_en.json
+@@ -57434,6 +57434,7 @@
+   "ErrorCode_FloroRanchTributeCoinLimit_Text": "Insufficient Dreamland Coupons",
+   "ErrorCode_FunctionUnlocked": "Function locked",
+   "ErrorCode_GachaRoleDevelopInsNotOpen": "Challenge closed or currently in Co-op Mode",
++  "ErrorCode_GivebackScoreCannotReward_Text": "",
+   "ErrorCode_H5ViewActivityNotFindDb": "Unable to fetch player information. Please try again later.",
+   "ErrorCode_HarvestActivityLimitDataNotFind_Text": "The parameters of the event are incorrect, if you have any questions, please contact customer service to deal with them.",
+   "ErrorCode_HarvestDiffConfigNotFind_Text": "The parameters of the event are incorrect, if you have any questions, please contact customer service to deal with them.",
+@@ -108358,7 +108359,7 @@
+   "HelpText_7_Title": "Character Introduction: Taoqi",
+   "HelpText_80_Content": "[Eligibility]\nReach Union Level 8\n\n[Event Rules]\nAfter the event starts, log in to the game to claim daily sign-in rewards. Sign-in records refresh daily at 04:00 server time.\nAfter the event ends, any unclaimed sign-in rewards you earned will be reissued via in-game mail within 30 days upon your next login.",
+   "HelpText_80_Title": "Gifts of Celestial Light Event Rules",
+-  "HelpText_844_Content": "[Resonator Skill Tutorial]\nPractice the combat techniques of selected Resonators in simulated challenges.\n※ Auto Demo for some lineups may fail if there's a network issue or your device is overloaded. Check your connection or adjust your settings, then try again.\n\n[Basic Training]\nLearn the essential combat techniques in simulated challenges.",
++  "HelpText_844_Content": "[Resonator Skill Tutorial]\nPractice the combat techniques of selected Resonators in simulated challenges.\n※ Auto Demo for some lineups may fail if there's a network issue or your device is overloaded. Check your connection or adjust your settings, then try again.\n※ Auto Demo is for reference only. Actual combat results may vary.\n\n[Basic Training]\nLearn the essential combat techniques in simulated challenges.",
+   "HelpText_844_Title": "Path of Growth",
+   "HelpText_84_Content": "[About]\nWe have prepared awesome rewards as our thank you to Rovers from across the world for your support.\nYou may claim your rewards once the event goes live.\n\n[Eligibility]\nReach Union Level 8.\n\n[Event Rules]\nRewards for this event will be distributed in three stages, each stage will unlock on the specified date (server time 04:00).\nPlease note that rewards for this event will NOT be reissued via in-game mail once the event ends. Please keep in the the event duration and claim the rewards before the end of the event.",
+   "HelpText_84_Title": "About Gifts of Gratitude Event",
+@@ -275026,7 +275027,7 @@
+   "Quest_273750000_ChildQuestTip_273_16": "Music sheet at Hawks' Roost",
+   "Quest_273750000_ChildQuestTip_273_17": "Music sheet at Ground Zero",
+   "Quest_273750000_ChildQuestTip_273_18": "Music sheet at Sunlight Drive-In",
+-  "Quest_273750000_ChildQuestTip_273_19": "Music sheet at Saltcoral Springs",
++  "Quest_273750000_ChildQuestTip_273_19": "Music sheet at Archspring Waterpath",
+   "Quest_273750000_ChildQuestTip_273_20": "Music Sheet at the Dreamcatcher Settlement",
+   "Quest_273750000_ChildQuestTip_273_23": "",
+   "Quest_273750000_ChildQuestTip_273_3": "Go find Lucielle",
+diff --git a/4.0.10-prod/MultiText_es.json b/4.0.11-prod/MultiText_es.json
+index 24f79b8..4237634 100644
+--- a/4.0.10-prod/MultiText_es.json
++++ b/4.0.11-prod/MultiText_es.json
+@@ -48015,7 +48015,7 @@
+   "Entity_4ce4cafdd0561280fd6d83b005d6a771fb3aaf073e929abaffc0888dcf02f754": "Menú antiguo",
+   "Entity_4ce59ba6ef63a03824e69a34502fbbed6b09ad0d8e5b9ed1c2dd010e304d1c4c": "Cazador: Viento",
+   "Entity_4ce5b0c1025dc72b279b980287f68f994fc618a74b9905b30825a8c07426fe92": "Ayudar al peregrino",
+-  "Entity_4ce83b6ee0796d628365a2beeca26fac2247dc4da9d29ca9a0b623aeeb250608": "Iniciar",
++  "Entity_4ce83b6ee0796d628365a2beeca26fac2247dc4da9d29ca9a0b623aeeb250608": "Desafiar",
+   "Entity_4cea0a2ba78f76c2ba2d56be8f51d515c57b97f82a4518570c37e3d2c6c4ef76": "Taiming",
+   "Entity_4ceb78cca59e8146bd94b796ec45a5db832041948eaa4efa6e3a470952468148": "Texto de prueba",
+   "Entity_4cf1beacddcd897a3f4abe0ce548758f9341c0a277202c80b9a7ad4c6e73414f": "Texto de prueba",
+@@ -49268,7 +49268,7 @@
+   "Entity_74c135e22da9dc1df044e3753f2df41226f23b31a1ba1de505ffa30b2049837a": "Señor Carbón",
+   "Entity_74cc12be00200a08aaa8fa0c2a3e38e16bfe47d7b8e1723fe6132010d364ff27": "Millicent",
+   "Entity_74d025c4ef3fa8bb7fe242a2bcaac468b6da812a33f8f00fcc4873b995726829": "Michele",
+-  "Entity_74d1062513df28e99940b62a5ffc4ea1904d09c05763b26dc5d856c5ad9620cf": "Iniciar",
++  "Entity_74d1062513df28e99940b62a5ffc4ea1904d09c05763b26dc5d856c5ad9620cf": "Desafiar",
+   "Entity_74d93f1edf287ccf4d228a06afe3137bdc452ffe0af6e28eec7ac5d787aae6e4": "Anila",
+   "Entity_74efe3f057391948a13600bbcaa9794981663026fd752fb3baf48dca5a20a6cb": "«Anuncio de Negocios del Puerto»",
+   "Entity_74f5f8aca688dbcd8f5a456b71f8b96e493b7041284ae155d1bda47483713521": "Meredia",
+@@ -57434,6 +57434,7 @@
+   "ErrorCode_FloroRanchTributeCoinLimit_Text": "Cupones insuficientes.",
+   "ErrorCode_FunctionUnlocked": "Función bloqueada.",
+   "ErrorCode_GachaRoleDevelopInsNotOpen": "Desafío cerrado o actualmente en modo co-op.",
++  "ErrorCode_GivebackScoreCannotReward_Text": "",
+   "ErrorCode_H5ViewActivityNotFindDb": "No se pudo obtener la información del jugador. Inténtalo de nuevo más tarde.",
+   "ErrorCode_HarvestActivityLimitDataNotFind_Text": "Los parámetros del evento son incorrectos, si tienes alguna pregunta, por favor contacta al servicio al cliente para tratarlos.",
+   "ErrorCode_HarvestDiffConfigNotFind_Text": "Los parámetros del evento son incorrectos, si tienes alguna pregunta, por favor contacta al servicio al cliente para tratarlos.",
+@@ -108358,7 +108359,7 @@
+   "HelpText_7_Title": "Intr. de resonadores: Taoqi",
+   "HelpText_80_Content": "[Requisitos de participación]\nAlcanzar el nivel de Unión 8.\n\n[Reglas del evento]\n1. Una vez que comience el evento, inicia sesión en el juego para reclamar las recompensas de registro. El registro de inicio de sesión se actualiza diariamente a las 4:00 (hora del servidor).\n2. Las recompensas no reclamadas al finalizar el evento se enviarán automáticamente a tu correo dentro del juego si inicias sesión en los siguientes 30 días.",
+   "HelpText_80_Title": "Regalos de luz celestial",
+-  "HelpText_844_Content": "[Tutorial de personajes]\nDomina las habilidades del personaje específico en Simulaciones.\n※ La función de demostración automática de algunos equipos podría fallar si hay problemas de red o si el dispositivo está sobrecargado. Comprueba tu conexión o ajusta la configuración y vuelve a intentarlo.\n\n[Entrenamiento básico]\nDomina las habilidades básicas de combate en Simulaciones.",
++  "HelpText_844_Content": "[Tutorial de personajes]\nDomina las habilidades del personaje específico en Simulaciones.\n※ La función de demostración automática de algunos equipos podría fallar si hay problemas de red o si el dispositivo está sobrecargado. Comprueba tu conexión o ajusta la configuración y vuelve a intentarlo.\n※ La demostración automática es solo para referencia. Los resultados reales en combate pueden variar.\n\n[Entrenamiento básico]\nDomina las habilidades básicas de combate en Simulaciones.",
+   "HelpText_844_Title": "Camino de crecimiento",
+   "HelpText_84_Content": "[Acerca del evento]\nHemos preparado recompensas geniales como nuestro agradecimiento a los Errantes de todo el mundo por vuestro apoyo.\nPodéis reclamar vuestras recompensas una vez que el evento esté activo.\n\n[Requisitos de participación]\nAlcanza el nivel de Unión 8.\n\n[Reglas del evento]\nLas recompensas de este evento se distribuirán en tres etapas, cada etapa se desbloqueará en la fecha especificada (hora del servidor 04:00).\nTen en cuenta que las recompensas de este evento NO se volverán a emitir por correo dentro del juego una vez que el evento termine. Por favor, ten en cuenta la duración del evento y reclama las recompensas antes del final del evento.",
+   "HelpText_84_Title": "Gratitud especial",
+@@ -275026,7 +275027,7 @@
+   "Quest_273750000_ChildQuestTip_273_16": "Fragmento de partitura del Nido de los Halcones",
+   "Quest_273750000_ChildQuestTip_273_17": "Fragmento de partitura de la Zona Cero",
+   "Quest_273750000_ChildQuestTip_273_18": "Fragmento de partitura del Autocine Luz Solar",
+-  "Quest_273750000_ChildQuestTip_273_19": "Fragmento de partitura de los Manantiales de Salcoral",
++  "Quest_273750000_ChildQuestTip_273_19": "Fragmento de partitura de la Acuavía Arcolago",
+   "Quest_273750000_ChildQuestTip_273_20": "Fragmento de partitura del Asentamiento de Atrapasueños",
+   "Quest_273750000_ChildQuestTip_273_23": "",
+   "Quest_273750000_ChildQuestTip_273_3": "Ve a buscar a Lucielle.",
+@@ -360080,7 +360081,7 @@
+   "ZYJDLQ_19_9": "*****************************************************************************************************************",
+   "ZYJDLQ_1_1": "************************************",
+   "ZYJDLQ_1_2": "************************************************",
+-  "ZYJDLQ_1_3": "*******************************",
++  "ZYJDLQ_1_3": "*********************************",
+   "ZYJDLQ_20_1": "*********************************************************",
+   "ZYJDLQ_21_1": "***********************************************************************",
+   "ZYJDLQ_22_1": "**********************************************************************************************************************",
+diff --git a/4.0.10-prod/MultiText_es_1sthalf.json b/4.0.11-prod/MultiText_es_1sthalf.json
+index 2e8f860..3a086a3 100644
+--- a/4.0.10-prod/MultiText_es_1sthalf.json
++++ b/4.0.11-prod/MultiText_es_1sthalf.json
+@@ -2314,7 +2314,7 @@
+   "ZYJDLQ_19_9": "¡Ejem! ¡Está bien, está bien! Haré caso la próxima vez. ¿Desde cuándo nuestra pequeña Lucielle se pone tan seria?",
+   "ZYJDLQ_1_1": "(Ubicación: Manantiales de Salcoral)",
+   "ZYJDLQ_1_2": "¡{PlayerName}! Estoy en los Manantiales de #%&@9",
+-  "ZYJDLQ_1_3": "¡#sd9 hay un Cavad#@%& salt%#3!",
++  "ZYJDLQ_1_3": "¡#sd9 hay un Excavad#@%& salt%#3!",
+   "ZYJDLQ_20_1": "¡Está entrando agua en la cueva de al lado, {PlayerName}!",
+   "ZYJDLQ_21_1": "(Estos peces... Están todos envueltos en pompas del «Horror Abisal»)...",
+   "ZYJDLQ_22_1": "(Otro dispositivo igual al anterior. Esos peces tienen un color extraño. ¿Será que el dispositivo los está afectando?)",
+diff --git a/4.0.10-prod/MultiText_fr.json b/4.0.11-prod/MultiText_fr.json
+index 0e70039..1ad553e 100644
+--- a/4.0.10-prod/MultiText_fr.json
++++ b/4.0.11-prod/MultiText_fr.json
+@@ -57434,6 +57434,7 @@
+   "ErrorCode_FloroRanchTributeCoinLimit_Text": "Coupons du parc insuffisants",
+   "ErrorCode_FunctionUnlocked": "Fonction non disponible.",
+   "ErrorCode_GachaRoleDevelopInsNotOpen": "Défi terminé ou en mode Co-op actuellement",
++  "ErrorCode_GivebackScoreCannotReward_Text": "",
+   "ErrorCode_H5ViewActivityNotFindDb": "Impossible de trouver l'info du joueur. Veuillez réessayer plus tard.",
+   "ErrorCode_HarvestActivityLimitDataNotFind_Text": "Les paramètres de l'événement sont incorrects, si vous avez des questions, veuillez contacter le service clientèle pour les traiter.",
+   "ErrorCode_HarvestDiffConfigNotFind_Text": "Les paramètres de l'événement sont incorrects, si vous avez des questions, veuillez contacter le service clientèle pour les traiter.",
+@@ -108358,7 +108359,7 @@
+   "HelpText_7_Title": "Profil du personnage - Momoji",
+   "HelpText_80_Content": "« Conditions de participation »\nNiveau de l'Union atteint 8\n\n« Détails »\nPendant l'événement, connectez-vous au jeu après 04:00 chaque jour pour obtenir des récompenses. \nS'il existe des récompenses non réclamées à la fin de l'événement, elles seront automatiquement envoyées dans votre messagerie du jeu si vous vous connectez au jeu dans les 30 jours après la fin de l'événement.",
+   "HelpText_80_Title": "Info : Cadeaux lumineux",
+-  "HelpText_844_Content": "[Tutoriels]\nEntraînez-vous à maîtriser les techniques de combat des Résonateurs sélectionnés dans des défis simulés.\n※ La démonstration automatique peut ne pas fonctionner pour certaines compositions d’équipe si votre connexion est instable ou si votre appareil est surchargé. Vérifiez votre connexion ou ajustez vos paramètres, puis réessayez.\n\n[Formation de base]\nApprenez les techniques de combat essentielles dans des défis simulés.",
++  "HelpText_844_Content": "[Tutoriels]\nEntraînez-vous à maîtriser les techniques de combat des Résonateurs sélectionnés dans des défis simulés.\n※ La démonstration automatique peut ne pas fonctionner pour certaines compositions d’équipe si votre connexion est instable ou si votre appareil est surchargé. Vérifiez votre connexion ou ajustez vos paramètres, puis réessayez.\n※ Démo automatique à titre indicatif uniquement. Les résultats de combat réels peuvent différer.\n\n[Formation de base]\nApprenez les techniques de combat essentielles dans des défis simulés.",
+   "HelpText_844_Title": "Chemin de Croissance",
+   "HelpText_84_Content": "[Introduction à l'activité] \n Nous remercions les Nomades du monde entier pour leur soutien. Nous avons préparé de généreuses récompenses pour les Nomades. \n Vous pouvez recevoir les récompenses dans l'interface de l'activité une fois que le temps de réception est atteint. \n [Conditions de participation] \n Le Niveau de l'Union doit avoir atteint le niveau 8. \n [Règles de l'activité] \n Les récompenses de cette activité seront distribuées en trois étapes et débloquées à des moments précis (heure du serveur 04:00) ; \n Après la fin de l'activité, les récompenses de cette activité ne seront pas envoyées par courrier, veuillez prendre note du temps de l'activité et participer à temps.",
+   "HelpText_84_Title": "Notes : Remerciement spécial",
+diff --git a/4.0.10-prod/MultiText_id.json b/4.0.11-prod/MultiText_id.json
+index d4c1cb4..b4035a0 100644
+--- a/4.0.10-prod/MultiText_id.json
++++ b/4.0.11-prod/MultiText_id.json
+@@ -57434,6 +57434,7 @@
+   "ErrorCode_FloroRanchTributeCoinLimit_Text": "",
+   "ErrorCode_FunctionUnlocked": "",
+   "ErrorCode_GachaRoleDevelopInsNotOpen": "",
++  "ErrorCode_GivebackScoreCannotReward_Text": "",
+   "ErrorCode_H5ViewActivityNotFindDb": "",
+   "ErrorCode_HarvestActivityLimitDataNotFind_Text": "",
+   "ErrorCode_HarvestDiffConfigNotFind_Text": "",
+diff --git a/4.0.10-prod/MultiText_ja.json b/4.0.11-prod/MultiText_ja.json
+index c9addd4..bfba57a 100644
+--- a/4.0.10-prod/MultiText_ja.json
++++ b/4.0.11-prod/MultiText_ja.json
+@@ -57434,6 +57434,7 @@
+   "ErrorCode_FloroRanchTributeCoinLimit_Text": "上納する遊園地チケットが足りません",
+   "ErrorCode_FunctionUnlocked": "機能がまだ解放していません",
+   "ErrorCode_GachaRoleDevelopInsNotOpen": "ダンジョンはすでに閉鎖されているか、現在はマルチプレイ中です",
++  "ErrorCode_GivebackScoreCannotReward_Text": "",
+   "ErrorCode_H5ViewActivityNotFindDb": "プレイヤー情報を取得できませんでした。時間をおいて再度お試しください。",
+   "ErrorCode_HarvestActivityLimitDataNotFind_Text": "イベント配置に異常を検知。ご不明な点等ありましたら、サポートにお問い合わせください",
+   "ErrorCode_HarvestDiffConfigNotFind_Text": "イベント配置に異常を検知。ご不明な点等ありましたら、サポートにお問い合わせください",
+@@ -108358,7 +108359,7 @@
+   "HelpText_7_Title": "共鳴者紹介ー桃祈",
+   "HelpText_80_Content": "【参加条件】\nユニオンレベル≧8\n\n【説明】\nイベント開催中、毎日サーバー時間04:00以降に、ゲームにログインすると、報酬を獲得できます。\nイベント終了時に未受取の報酬がある場合、イベント終了後30日以内にゲームにログインすると、自動的にメールにて配布されます。",
+   "HelpText_80_Title": "光集めプレゼントについて",
+-  "HelpText_844_Content": "【共鳴者チュートリアル】\n仮想訓練で、指定された共鳴者の戦い方を学べます。\n※通信が不安定な場合や端末の処理負荷が高い場合など、一部の編成チュートリアルでデモプレイが正常に動作しないことがあります。通信環境を確認するか、設定を調整してから、もう一度お試しください。\n\n【基本チュートリアル】\n仮想訓練で、戦闘の基本を学べます。",
++  "HelpText_844_Content": "【共鳴者チュートリアル】\n仮想訓練で、指定された共鳴者の戦い方を学べます。\n※通信が不安定な場合や端末の処理負荷が高い場合など、一部の編成チュートリアルでデモプレイが正常に動作しないことがあります。通信環境を確認するか、設定を調整してから、もう一度お試しください。\n※デモプレイは参考用です。実際の戦闘では、効果が異なる場合があります。\n\n【基本チュートリアル】\n仮想訓練で、戦闘の基本を学べます。",
+   "HelpText_844_Title": "強者の道程",
+   "HelpText_84_Content": "【特別感謝イベント】\n全世界のプレイヤーに感謝を込めて、プレゼントを用意いたしました！\n開催期間内、イベント画面で受取できます。\n\n【参加条件】\nユニオンレベル≧8。\n\n【詳細説明】\n特別感謝プレゼントは3段階あり、各段階は指定時間に解放されます。（サーバー時間04:00）。\nイベント終了後、未獲得の報酬を追加配布しませんので、ぜひ受取期間をご確認ください。",
+   "HelpText_84_Title": "特別感謝イベントについて",
+@@ -275026,7 +275027,7 @@
+   "Quest_273750000_ChildQuestTip_273_16": "ホークス・ルーストの楽譜",
+   "Quest_273750000_ChildQuestTip_273_17": "グラウンドゼロの楽譜",
+   "Quest_273750000_ChildQuestTip_273_18": "サンシャイン・ドライブインシアターの楽譜",
+-  "Quest_273750000_ChildQuestTip_273_19": "ソルトコーラルの大泉の楽譜",
++  "Quest_273750000_ChildQuestTip_273_19": "アーチスプリング水路の楽譜",
+   "Quest_273750000_ChildQuestTip_273_20": "ドリームキャッチャー集落の楽譜",
+   "Quest_273750000_ChildQuestTip_273_23": "",
+   "Quest_273750000_ChildQuestTip_273_3": "ルシェルに会いに行く",
+@@ -301819,7 +301820,7 @@
+   "ST_YYMRDHS_22_2": "近づいて確かめようとしたら、列車にいた若い看護師さんに後ろから呼び止められてさ。振り返った時には、隅にはもう何もなかったんだ。",
+   "ST_YYMRDHS_22_3": "しっ、声がでかいって……",
+   "ST_YYMRDHS_23_1": "将校の奴らは今頃、部屋でグラスを片手に俺たちを嘲笑ってるんだろうな。",
+-  "ST_YYMRDHS_23_2": "ああ、この先が地獄だってことくらい、誰だって分かっるさ。だがな、遅かれ早かれ、あいつらの番も回ってくる！",
++  "ST_YYMRDHS_23_2": "ああ、この先が地獄だってことくらい、誰だって分かってるさ。だがな、遅かれ早かれ、あいつらの番も回ってくる！",
+   "ST_YYMRDHS_23_3": "その地獄で、じっくり待っててやるよ！",
+   "ST_YYMRDHS_24_1": "こりゃあ、この戦争もいつ終わるか分かったもんじゃねえな。入隊したばかりの新兵まで、次々と前線に送り込まれてるらしい。",
+   "ST_YYMRDHS_24_2": "どうりで、この列車にもあどけない顔が多いわけね。かわいそうに……私たちが普段から目をかけてあげないと。",
+diff --git a/4.0.10-prod/MultiText_ko.json b/4.0.11-prod/MultiText_ko.json
+index 6006377..364c321 100644
+--- a/4.0.10-prod/MultiText_ko.json
++++ b/4.0.11-prod/MultiText_ko.json
+@@ -57434,6 +57434,7 @@
+   "ErrorCode_FloroRanchTributeCoinLimit_Text": "제출할 놀이공원 티켓이 부족합니다",
+   "ErrorCode_FunctionUnlocked": "기능 미해제",
+   "ErrorCode_GachaRoleDevelopInsNotOpen": "던전이 종료되었거나 멀티플레이 모드 진행 중입니다",
++  "ErrorCode_GivebackScoreCannotReward_Text": "",
+   "ErrorCode_H5ViewActivityNotFindDb": "유저 정보를 조회할 수 없습니다. 잠시 후 다시 시도하세요",
+   "ErrorCode_HarvestActivityLimitDataNotFind_Text": "이벤트 파라미터가 잘못되었습니다. 문의 사항이 있으실 경우 고객센터로 연락주시기 바랍니다",
+   "ErrorCode_HarvestDiffConfigNotFind_Text": "이벤트 파라미터가 잘못되었습니다. 문의 사항이 있으실 경우 고객센터로 연락주시기 바랍니다",
+@@ -108358,7 +108359,7 @@
+   "HelpText_7_Title": "캐릭터소개-도기",
+   "HelpText_80_Content": "『이벤트 조건』\n연각 레벨 Lv.8 달성\n\n『이벤트 규칙』\n이벤트 오픈 후 매일 서버 시간 04:00에 게임에 로그인하면 출석 보상을 수령할 수 있습니다.\n이벤트 종료 후, 수령하지 않은 보상은 이벤트 종료일로부터 30일 이내에 게임 접속 시 우편으로 발급됩니다",
+   "HelpText_80_Title": "불빛의 선물에 관하여",
+-  "HelpText_844_Content": "『캐릭터 튜토리얼』\n시뮬레이션 영역에서 지정된 공명자의 전투 테크닉을 배울 수 있습니다.\n※ 네트워크 이상이나 기기 과부하 등 원인으로 일부 파티 튜토리얼에서 데모 플레이가 정상적으로 진행되지 않을 수 있습니다. 네트워크 상태를 확인하거나 설정을 조정한 후 다시 시도해 주세요.\n\n『기본 훈련』\n시뮬레이션 영역에서 기초 전투 테크닉을 배울 수 있습니다",
++  "HelpText_844_Content": "『캐릭터 튜토리얼』\n시뮬레이션 영역에서 지정된 공명자의 전투 테크닉을 배울 수 있습니다.\n※ 네트워크 이상이나 기기 과부하 등 원인으로 일부 파티 튜토리얼에서 데모 플레이가 정상적으로 진행되지 않을 수 있습니다. 네트워크 상태를 확인하거나 설정을 조정한 후 다시 시도해 주세요.\n※ 데모 플레이는 참고용으로만 제공되며, 실제 전투에서의 효과를 기준으로 합니다.\n\n『기본 훈련』\n시뮬레이션 영역에서 기초 전투 테크닉을 배울 수 있습니다",
+   "HelpText_844_Title": "강자의 길",
+   "HelpText_84_Content": "『이벤트 소개』\n방랑자~ 항상 응원해 주셔서 깊이 감사드립니다. 감사의 마음을 담아 방랑자님을 위해 다양한 선물을 준비했습니다.\n수령 가능 시간이 되면 이벤트 페이지에서 수령할 수 있습니다.\n\n『이벤트 조건』\n연각 레벨 Lv.8 달성\n\n『이벤트 규칙』\n본 이벤트 보상은 3단계로 지급되며, 각 단계 보상은 지정된 시간(서버시간 04:00)에 따라 잠금해제 됩니다.\n이벤트 종료 후, 보상은 메일로 재지급되지 않으니 제때에 이벤트에 참여하시기 바랍니다",
+   "HelpText_84_Title": "특별 감사 선물에 관하여",
+@@ -275026,7 +275027,7 @@
+   "Quest_273750000_ChildQuestTip_273_16": "호크파 아지트의 악보",
+   "Quest_273750000_ChildQuestTip_273_17": "그라운드 제로의 악보",
+   "Quest_273750000_ChildQuestTip_273_18": "선라이트 자동차 극장의 악보",
+-  "Quest_273750000_ChildQuestTip_273_19": "솔트코랄 스프링스의 악보",
++  "Quest_273750000_ChildQuestTip_273_19": "아치스프링 수로의 악보",
+   "Quest_273750000_ChildQuestTip_273_20": "드림 캐쳐 마을의 악보",
+   "Quest_273750000_ChildQuestTip_273_23": "",
+   "Quest_273750000_ChildQuestTip_273_3": "루시엘 찾아가기",
+diff --git a/4.0.10-prod/MultiText_pt.json b/4.0.11-prod/MultiText_pt.json
+index 93b801c..b3706a3 100644
+--- a/4.0.10-prod/MultiText_pt.json
++++ b/4.0.11-prod/MultiText_pt.json
+@@ -57434,6 +57434,7 @@
+   "ErrorCode_FloroRanchTributeCoinLimit_Text": "Cupons da Terra dos Sonhos insuficientes",
+   "ErrorCode_FunctionUnlocked": "Função bloqueada",
+   "ErrorCode_GachaRoleDevelopInsNotOpen": "Desafio fechado ou atualmente no modo cooperativo",
++  "ErrorCode_GivebackScoreCannotReward_Text": "",
+   "ErrorCode_H5ViewActivityNotFindDb": "Não foi possível obter informações do jogador. Tente novamente mais tarde.",
+   "ErrorCode_HarvestActivityLimitDataNotFind_Text": "Os parâmetros do evento estão incorretos, se você tiver alguma dúvida, entre em contato com o serviço de atendimento ao cliente para resolvê-las.",
+   "ErrorCode_HarvestDiffConfigNotFind_Text": "Os parâmetros do evento estão incorretos, se você tiver alguma dúvida, entre em contato com o serviço de atendimento ao cliente para resolvê-las.",
+@@ -108358,7 +108359,7 @@
+   "HelpText_7_Title": "Introdução do Ressonante: Taoqi",
+   "HelpText_80_Content": "Elegibilidade\nAlcançar nível de União 8\n\nRegras do Evento\nApós o início do evento, faça login no jogo para resgatar as recompensas de login. O registro de login é atualizado diariamente às 4h00 no horário do servidor.\nApós o término do evento, todas as recompensas de login não resgatadas que você obteve serão reenviadas via email no jogo dentro de 30 dias quando você fizer login no jogo.",
+   "HelpText_80_Title": "Regras do evento Dádivas da Luz Celestial",
+-  "HelpText_844_Content": "\"Tutorial de Habilidade de Ressonante\"\nAprenda as técnicas de combate do Ressonante escolhido no Desafio de Simulação.\n※Em caso de anomalia na rede ou sobrecarga de desempenho do dispositivo, a demonstração automática do Tutorial de Equipe pode apresentar falhas. Verifique a conexão ou ajuste as configurações e tente novamente.\n\n\"Treinamento Básico\"\nAprenda as técnicas básicas de combate no Desafio de Simulação.",
++  "HelpText_844_Content": "Tutorial de Habilidade de Ressonante\nAprenda as técnicas de combate do Ressonante escolhido no Desafio de Simulação.\n※Em caso de anomalia na rede ou sobrecarga de desempenho do dispositivo, a demonstração automática do Tutorial de Equipe pode apresentar falhas. Verifique a conexão ou ajuste as configurações e tente novamente.\n※ A demonstração automática serve apenas como referência. Os efeitos reais podem variar em combate.\n\nTreinamento Básico\nAprenda as técnicas básicas de combate no Desafio de Simulação.",
+   "HelpText_844_Title": "Desenvolvimento",
+   "HelpText_84_Content": "[Sobre]\nPreparamos recompensas incríveis como nosso agradecimento aos Rover\ns de todo o mundo por seu apoio.\nVocê pode resgatar suas recompensas assim que o evento estiver ativo.\n\n[Elegibilidade]\nAlcançar o nível de União 8.\n\n[Regras do Evento]\nAs recompensas deste evento serão distribuídas em três fases, cada fase será desbloqueada na data especificada (horário do servidor 04h00).\nNote que as recompensas deste evento NÃO serão reenviadas via email do jogo uma vez que o evento termine. Mantenha-se atento à duração do evento e resgate as recompensas antes do final do evento.",
+   "HelpText_84_Title": "Sobre o Evento de Dádivas da Gratidão",
+@@ -255054,7 +255055,7 @@
+   "PrefabTextItem_3401020300_Text": "Confirmar",
+   "PrefabTextItem_3401211852_Text": "Ver perfil",
+   "PrefabTextItem_3401231097_Text": "Habilidade Aprimorada",
+-  "PrefabTextItem_3401235253_Text": "Dublador:",
++  "PrefabTextItem_3401235253_Text": "Dublador: ",
+   "PrefabTextItem_3401386716_Text": "Resgatável",
+   "PrefabTextItem_3402222144_Text": "Ligado",
+   "PrefabTextItem_3402527030_Text": "Iniciar Desafio",
+diff --git a/4.0.10-prod/MultiText_ru.json b/4.0.11-prod/MultiText_ru.json
+index 076b75e..d01e078 100644
+--- a/4.0.10-prod/MultiText_ru.json
++++ b/4.0.11-prod/MultiText_ru.json
+@@ -57434,6 +57434,7 @@
+   "ErrorCode_FloroRanchTributeCoinLimit_Text": "",
+   "ErrorCode_FunctionUnlocked": "",
+   "ErrorCode_GachaRoleDevelopInsNotOpen": "",
++  "ErrorCode_GivebackScoreCannotReward_Text": "",
+   "ErrorCode_H5ViewActivityNotFindDb": "",
+   "ErrorCode_HarvestActivityLimitDataNotFind_Text": "",
+   "ErrorCode_HarvestDiffConfigNotFind_Text": "",
+diff --git a/4.0.10-prod/MultiText_th.json b/4.0.11-prod/MultiText_th.json
+index 1543da6..916829b 100644
+--- a/4.0.10-prod/MultiText_th.json
++++ b/4.0.11-prod/MultiText_th.json
+@@ -57434,6 +57434,7 @@
+   "ErrorCode_FloroRanchTributeCoinLimit_Text": "คูปองแดนฝันไม่เพียงพอ",
+   "ErrorCode_FunctionUnlocked": "ฟังก์ชันยังไม่ปลดล็อก",
+   "ErrorCode_GachaRoleDevelopInsNotOpen": "ดันเจี้ยนปิดแล้ว หรือคุณอยู่ในโหมด Co-op",
++  "ErrorCode_GivebackScoreCannotReward_Text": "",
+   "ErrorCode_H5ViewActivityNotFindDb": "ไม่พบข้อมูลของผู้เล่น โปรดลองอีกครั้งในภายหลัง",
+   "ErrorCode_HarvestActivityLimitDataNotFind_Text": "พารามิเตอร์ของกิจกรรมไม่ถูกต้อง หากคุณมีข้อสงสัย โปรดติดต่อฝ่ายบริการลูกค้าให้ช่วยจัดการ",
+   "ErrorCode_HarvestDiffConfigNotFind_Text": "พารามิเตอร์ของกิจกรรมไม่ถูกต้อง หากคุณมีข้อสงสัย โปรดติดต่อฝ่ายบริการลูกค้าให้ช่วยจัดการ",
+@@ -108358,7 +108359,7 @@
+   "HelpText_7_Title": "แนะนำตัวละคร: Taoqi",
+   "HelpText_80_Content": "คุณสมบัติ\nมีเลเวลยูเนียนถึง 8\n\nกติกากิจกรรม\nหลังจากกิจกรรมเริ่มขึ้น เข้าสู่ระบบเกมเพื่อรับรางวัลลงชื่อเข้าใช้ ประวัติการลงชื่อเข้าใช้จะรีเฟรชตอน 4:00 ตามเวลาเซิร์ฟเวอร์\nหลังจากกิจกรรมจบลง รางวัลลงชื่อเข้าใช้ที่ไม่ได้รับทั้งหมดที่คุณได้รับจะมอบให้ใหม่ทางจดหมายในเกมภายใน 30 วันเมื่อคุณเข้าสู่ระบบเกม",
+   "HelpText_80_Title": "กติกากิจกรรมของขวัญแห่งแสงสวรรค์",
+-  "HelpText_844_Content": "[บทฝึกสอนการใช้เรโซเนเตอร์]\nเรียนรู้ทักษะการต่อสู้ของเรโซเนเตอร์ที่กำหนดในเขตแดนจำลอง\n※ ในกรณีที่เครือข่ายขัดข้องหรืออุปกรณ์มีภาระการประมวลผลสูง อาจทำให้การสาธิตอัตโนมัติของบทฝึกสอนทีมบางส่วนแสดงผลผิดปกติ โปรดตรวจสอบการเชื่อมต่อเครือข่ายหรือปรับการตั้งค่าแล้วลองอีกครั้ง\n\n[การฝึกพื้นฐาน]\nเรียนรู้ทักษะการต่อสู้พื้นฐานในเขตแดนจำลอง",
++  "HelpText_844_Content": "[บทฝึกสอนการใช้เรโซเนเตอร์]\nเรียนรู้ทักษะการต่อสู้ของเรโซเนเตอร์ที่กำหนดในเขตแดนจำลอง\n※ ในกรณีที่เครือข่ายขัดข้องหรืออุปกรณ์มีภาระการประมวลผลสูง อาจทำให้การสาธิตอัตโนมัติของบทฝึกสอนทีมบางส่วนแสดงผลผิดปกติ โปรดตรวจสอบการเชื่อมต่อเครือข่ายหรือปรับการตั้งค่าแล้วลองอีกครั้ง\n※ การสาธิตอัตโนมัติใช้สำหรับอ้างอิงเท่านั้น ผลที่แท้จริงจะขึ้นอยู่กับการต่อสู้จริง\n\n[การฝึกพื้นฐาน]\nเรียนรู้ทักษะการต่อสู้พื้นฐานในเขตแดนจำลอง",
+   "HelpText_844_Title": "เส้นทางแห่งการเติบโต",
+   "HelpText_84_Content": "[เกี่ยวกับ]\nเราได้เตรียมรางวัลสุดพิเศษไว้เป็นคำขอบคุณสำหรับการสนับสนุนจากผู้พเนจรจากทั่วโลก\nคุณสามารถรับรางวัลได้เมื่อกิจกรรมเริ่มขึ้น\n\n[คุณสมบัติ]\nมีเลเวลยูเนียนถึง 8\n\n[กติกากิจกรรม]\nรางวัลสำหรับกิจกรรมนี้จะแจกจ่ายให้ในสามช่วง โดยแต่ละช่วงจะปลดล็อกในวันที่ระบุ (04:00 ตามเวลาเซิร์ฟเวอร์)\nโปรดทราบว่ารางวัลสำหรับกิจกรรมนี้จะไม่มอบให้ใหม่ผ่านจดหมายภายในเกมเมื่อกิจกรรมจบลง โปรดอยู่ในช่วงกิจกรรมและรับรางวัลก่อนที่กิจกรรมจะจบลง",
+   "HelpText_84_Title": "เกี่ยวกับกิจกรรมของขวัญขอบคุณ",
+@@ -275026,7 +275027,7 @@
+   "Quest_273750000_ChildQuestTip_273_16": "โน้ตเพลงที่ชุมนุมเหยี่ยว",
+   "Quest_273750000_ChildQuestTip_273_17": "โน้ตเพลงที่กราวด์ซีโร่",
+   "Quest_273750000_ChildQuestTip_273_18": "โน้ตเพลงที่โรงหนังไดรฟ์อินซันไลท์",
+-  "Quest_273750000_ChildQuestTip_273_19": "โน้ตเพลงที่ซอลท์คอรัลสปริงส์",
++  "Quest_273750000_ChildQuestTip_273_19": "โน้ตเพลงที่ทางน้ำอาร์ชสปริง",
+   "Quest_273750000_ChildQuestTip_273_20": "โน้ตเพลงที่ชุมนุมผู้ดักฝัน",
+   "Quest_273750000_ChildQuestTip_273_23": "",
+   "Quest_273750000_ChildQuestTip_273_3": "ไปหา Lucielle",
+diff --git a/4.0.10-prod/MultiText_vi.json b/4.0.11-prod/MultiText_vi.json
+index 994c649..cd041a5 100644
+--- a/4.0.10-prod/MultiText_vi.json
++++ b/4.0.11-prod/MultiText_vi.json
+@@ -57434,6 +57434,7 @@
+   "ErrorCode_FloroRanchTributeCoinLimit_Text": "",
+   "ErrorCode_FunctionUnlocked": "",
+   "ErrorCode_GachaRoleDevelopInsNotOpen": "",
++  "ErrorCode_GivebackScoreCannotReward_Text": "",
+   "ErrorCode_H5ViewActivityNotFindDb": "",
+   "ErrorCode_HarvestActivityLimitDataNotFind_Text": "",
+   "ErrorCode_HarvestDiffConfigNotFind_Text": "",
+diff --git a/4.0.10-prod/MultiText_zh-Hans.json b/4.0.11-prod/MultiText_zh-Hans.json
+index a315056..a655521 100644
+--- a/4.0.10-prod/MultiText_zh-Hans.json
++++ b/4.0.11-prod/MultiText_zh-Hans.json
+@@ -57434,6 +57434,7 @@
+   "ErrorCode_FloroRanchTributeCoinLimit_Text": "缴纳乐园券不足",
+   "ErrorCode_FunctionUnlocked": "功能未解锁",
+   "ErrorCode_GachaRoleDevelopInsNotOpen": "副本已关闭或当前处于多人游戏模式",
++  "ErrorCode_GivebackScoreCannotReward_Text": "奖励无法领取",
+   "ErrorCode_H5ViewActivityNotFindDb": "无法查询到玩家信息，请稍后再试。",
+   "ErrorCode_HarvestActivityLimitDataNotFind_Text": "活动参数错误，如有疑问请联系客服处理。",
+   "ErrorCode_HarvestDiffConfigNotFind_Text": "活动参数错误，如有疑问请联系客服处理。",
+@@ -108358,7 +108359,7 @@
+   "HelpText_7_Title": "角色介绍-桃祈",
+   "HelpText_80_Content": "【参与条件】\n联觉等级达到8级\n\n【活动规则】\n活动开启后每天服务器时间04:00登录游戏即可领取签到奖励；\n活动结束后，存在已完成签到但未领取奖励时，若在活动结束后30天内登录游戏，奖励将会通过邮件进行补发。",
+   "HelpText_80_Title": "拾光赠礼活动说明",
+-  "HelpText_844_Content": "【角色教学】\n在模拟领域内学习指定共鸣者的战斗技巧。\n※在网络异常或设备性能负载过高等情况时，可能会导致部分编队教学的自动演示表现异常，请检查网络或调整设置后重试。\n\n【基础训练】\n在模拟领域内学习基础的战斗技巧。",
++  "HelpText_844_Content": "【角色教学】\n在模拟领域内学习指定共鸣者的战斗技巧。\n※在网络异常或设备性能负载过高等情况时，可能会导致部分编队教学的自动演示表现异常，请检查网络或调整设置后重试。\n※自动演示仅供参考，效果以实战为准。\n\n【基础训练】\n在模拟领域内学习基础的战斗技巧。",
+   "HelpText_844_Title": "强者之路",
+   "HelpText_84_Content": "【活动简介】\n感谢全球漂泊者的大力支持，我们为漂泊者们准备了丰厚的奖励。\n达到领取时间即可到活动界面领取。\n\n【参与条件】\n联觉等级达到8级。\n\n【活动规则】\n本次活动奖励将分为三个阶段领取，各阶段按照指定时间（服务器时间04:00）解锁；\n活动结束后，本次活动的奖励将不会通过邮件进行补发，请漂泊者注意活动时间及时参与。",
+   "HelpText_84_Title": "特别感恩回馈活动说明",
+@@ -275026,7 +275027,7 @@
+   "Quest_273750000_ChildQuestTip_273_16": "翎鹰聚落的乐谱",
+   "Quest_273750000_ChildQuestTip_273_17": "原爆点的乐谱",
+   "Quest_273750000_ChildQuestTip_273_18": "日光汽车影院的乐谱",
+-  "Quest_273750000_ChildQuestTip_273_19": "大盐瑚泉的乐谱",
++  "Quest_273750000_ChildQuestTip_273_19": "穹泉水道的乐谱",
+   "Quest_273750000_ChildQuestTip_273_20": "捕梦者聚落的乐谱",
+   "Quest_273750000_ChildQuestTip_273_23": "",
+   "Quest_273750000_ChildQuestTip_273_3": "去找露希尔",
+diff --git a/4.0.10-prod/MultiText_zh-Hant.json b/4.0.11-prod/MultiText_zh-Hant.json
+index 18d6e91..234cfc8 100644
+--- a/4.0.10-prod/MultiText_zh-Hant.json
++++ b/4.0.11-prod/MultiText_zh-Hant.json
+@@ -57434,6 +57434,7 @@
+   "ErrorCode_FloroRanchTributeCoinLimit_Text": "繳納樂園券不足",
+   "ErrorCode_FunctionUnlocked": "功能未解鎖",
+   "ErrorCode_GachaRoleDevelopInsNotOpen": "副本已關閉或當前處於多人遊戲模式",
++  "ErrorCode_GivebackScoreCannotReward_Text": "",
+   "ErrorCode_H5ViewActivityNotFindDb": "無法查詢到玩家資訊，請稍後再試。",
+   "ErrorCode_HarvestActivityLimitDataNotFind_Text": "活動參數錯誤，如有疑問請聯系客服處理。",
+   "ErrorCode_HarvestDiffConfigNotFind_Text": "活動參數錯誤，如有疑問請聯系客服處理。",
+@@ -108358,7 +108359,7 @@
+   "HelpText_7_Title": "角色介紹-桃祈",
+   "HelpText_80_Content": "【參與條件】\n聯覺等級達到8級\n\n【活動規則】\n活動開啟後每天伺服器時間04:00登入遊戲即可領取簽到獎勵； \n活動結束後，存在已完成簽到但未領取獎勵時，若在活動結束後30天內登入遊戲，獎勵將會透過郵件進行補發。",
+   "HelpText_80_Title": "拾光贈禮活動說明",
+-  "HelpText_844_Content": "【角色教學】\n在模擬領域內學習指定共鳴者的戰鬥技巧。\n※在網路異常或設備性能負載過高等情況時，可能會導致部分編隊教學的自動演示表現異常，請檢查網路或調整設定後重試。\n\n【基礎訓練】\n在模擬領域內學習基礎的戰鬥技巧。",
++  "HelpText_844_Content": "【角色教學】\n在模擬領域內學習指定共鳴者的戰鬥技巧。\n※在網路異常或裝置性能負載過高等情況時，可能會導致部分編隊教學的自動演示表現異常，請檢查網路或調整設定後重試。\n※自動演示僅供參考，效果以實戰為準。\n\n【基礎訓練】\n在模擬領域內學習基礎的戰鬥技巧。",
+   "HelpText_844_Title": "強者之路",
+   "HelpText_84_Content": "【活動簡介】\n感謝全球漂泊者的大力支持，我們為漂泊者們準備了豐厚的獎勵。 \n達到領取時間即可到活動介面領取。 \n\n【參與條件】\n聯覺等級達到8級。 \n\n【活動規則】\n本次活動獎勵將分為三個階段領取，各階段按照指定時間（服務器時間04:00）解鎖； \n活動結束後，本次活動的獎勵將不會通過郵件進行補發，請漂泊者注意活動時間及時參與。",
+   "HelpText_84_Title": "特別感恩回饋活動說明",
+@@ -275026,7 +275027,7 @@
+   "Quest_273750000_ChildQuestTip_273_16": "翎鷹聚落的樂譜",
+   "Quest_273750000_ChildQuestTip_273_17": "原爆點的樂譜",
+   "Quest_273750000_ChildQuestTip_273_18": "日光汽車影院的樂譜",
+-  "Quest_273750000_ChildQuestTip_273_19": "大鹽瑚泉的樂譜",
++  "Quest_273750000_ChildQuestTip_273_19": "穹泉水道的樂譜",
+   "Quest_273750000_ChildQuestTip_273_20": "捕夢者聚落的樂譜",
+   "Quest_273750000_ChildQuestTip_273_23": "",
+   "Quest_273750000_ChildQuestTip_273_3": "去找露希爾",
